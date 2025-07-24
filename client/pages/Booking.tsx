@@ -455,6 +455,30 @@ export default function Booking() {
     return [];
   };
 
+  const getLabelForLevel = (level: number): string => {
+    const category = selectionPath[0];
+
+    if (category === 'smartphones') {
+      const labels = ['Brand', 'Series', 'Model'];
+      return labels[level - 1] || 'Selection';
+    } else if (category === 'tablets') {
+      const labels = ['Brand', 'Model'];
+      return labels[level - 1] || 'Selection';
+    } else if (category === 'computers') {
+      const labels = ['Type', 'Brand', 'Model'];
+      return labels[level - 1] || 'Selection';
+    } else if (category === 'smartwatches') {
+      const labels = ['Brand', 'Model'];
+      return labels[level - 1] || 'Selection';
+    } else if (category === 'game-consoles') {
+      const labels = ['Brand', 'Model'];
+      return labels[level - 1] || 'Selection';
+    }
+
+    // Default fallback
+    return ['Brand', 'Series', 'Model', 'Variant'][level - 1] || 'Selection';
+  };
+
   const handleSelectionAtLevel = (level: number, value: string) => {
     // Truncate the path to the current level and add the new selection
     const newPath = [...selectionPath.slice(0, level), value];
