@@ -375,6 +375,42 @@ const deviceFormLinks: Record<string, string> = {
   'iphone-14-plus': 'https://example.com/services/iphone-14-plus',
   'iphone-14': 'https://example.com/services/iphone-14',
 
+  // iPhone 13 Series
+  'iphone-13-pro-max': 'https://example.com/services/iphone-13-pro-max',
+  'iphone-13-pro': 'https://example.com/services/iphone-13-pro',
+  'iphone-13': 'https://example.com/services/iphone-13',
+  'iphone-13-mini': 'https://example.com/services/iphone-13-mini',
+
+  // iPhone 12 Series
+  'iphone-12-pro-max': 'https://example.com/services/iphone-12-pro-max',
+  'iphone-12-pro': 'https://example.com/services/iphone-12-pro',
+  'iphone-12': 'https://example.com/services/iphone-12',
+  'iphone-12-mini': 'https://example.com/services/iphone-12-mini',
+
+  // iPhone 11 Series
+  'iphone-11-pro-max': 'https://example.com/services/iphone-11-pro-max',
+  'iphone-11-pro': 'https://example.com/services/iphone-11-pro',
+  'iphone-11': 'https://example.com/services/iphone-11',
+
+  // iPhone X / XR / XS Series
+  'iphone-xr': 'https://example.com/services/iphone-xr',
+  'iphone-xs-max': 'https://example.com/services/iphone-xs-max',
+  'iphone-xs': 'https://example.com/services/iphone-xs',
+  'iphone-x': 'https://example.com/services/iphone-x',
+
+  // iPhone 8 Series
+  'iphone-8-plus': 'https://example.com/services/iphone-8-plus',
+  'iphone-8': 'https://example.com/services/iphone-8',
+
+  // iPhone 7 Series
+  'iphone-7-plus': 'https://example.com/services/iphone-7-plus',
+  'iphone-7': 'https://example.com/services/iphone-7',
+
+  // iPhone SE Series
+  'iphone-se-3rd': 'https://example.com/services/iphone-se-3rd-gen',
+  'iphone-se-2nd': 'https://example.com/services/iphone-se-2nd-gen',
+  'iphone-se-1st': 'https://example.com/services/iphone-se-1st-gen',
+
   // Samsung Galaxy S25 Series
   'galaxy-s25': 'https://example.com/services/galaxy-s25',
   'galaxy-s25-plus': 'https://example.com/services/galaxy-s25-plus',
@@ -385,19 +421,114 @@ const deviceFormLinks: Record<string, string> = {
   'galaxy-s24-plus': 'https://example.com/services/galaxy-s24-plus',
   'galaxy-s24-ultra': 'https://example.com/services/galaxy-s24-ultra',
 
-  // Other devices (examples)
-  'google-pixel': 'https://example.com/forms/google-pixel',
-  'motorola': 'https://example.com/forms/motorola',
+  // Samsung Galaxy S23 Series
+  'galaxy-s23': 'https://example.com/services/galaxy-s23',
+  'galaxy-s23-plus': 'https://example.com/services/galaxy-s23-plus',
+  'galaxy-s23-ultra': 'https://example.com/services/galaxy-s23-ultra',
+  'galaxy-s23-fe': 'https://example.com/services/galaxy-s23-fe',
+
+  // Samsung Galaxy S22 Series
+  'galaxy-s22': 'https://example.com/services/galaxy-s22',
+  'galaxy-s22-plus': 'https://example.com/services/galaxy-s22-plus',
+  'galaxy-s22-ultra': 'https://example.com/services/galaxy-s22-ultra',
+
+  // Samsung Galaxy S21 Series
+  'galaxy-s21': 'https://example.com/services/galaxy-s21',
+  'galaxy-s21-plus': 'https://example.com/services/galaxy-s21-plus',
+  'galaxy-s21-ultra': 'https://example.com/services/galaxy-s21-ultra',
+  'galaxy-s21-fe': 'https://example.com/services/galaxy-s21-fe',
+
+  // Samsung Galaxy S20 Series
+  'galaxy-s20': 'https://example.com/services/galaxy-s20',
+  'galaxy-s20-plus': 'https://example.com/services/galaxy-s20-plus',
+  'galaxy-s20-ultra': 'https://example.com/services/galaxy-s20-ultra',
+  'galaxy-s20-fe': 'https://example.com/services/galaxy-s20-fe',
+
+  // Samsung Galaxy S10 Series
+  'galaxy-s10': 'https://example.com/services/galaxy-s10',
+  'galaxy-s10-plus': 'https://example.com/services/galaxy-s10-plus',
+  'galaxy-s10e': 'https://example.com/services/galaxy-s10e',
+  'galaxy-s10-5g': 'https://example.com/services/galaxy-s10-5g',
+  'galaxy-s10-lite': 'https://example.com/services/galaxy-s10-lite',
+
+  // Samsung Galaxy S9 Series
+  'galaxy-s9': 'https://example.com/services/galaxy-s9',
+  'galaxy-s9-plus': 'https://example.com/services/galaxy-s9-plus',
+
+  // Samsung Galaxy S8 Series
+  'galaxy-s8': 'https://example.com/services/galaxy-s8',
+  'galaxy-s8-plus': 'https://example.com/services/galaxy-s8-plus',
+  'galaxy-s8-active': 'https://example.com/services/galaxy-s8-active',
+
+  // Samsung Galaxy S7 Series
+  'galaxy-s7': 'https://example.com/services/galaxy-s7',
+  'galaxy-s7-edge': 'https://example.com/services/galaxy-s7-edge',
+  'galaxy-s7-active': 'https://example.com/services/galaxy-s7-active',
+
+  // Other Phone Brands
+  'google-pixel': 'https://example.com/services/google-pixel',
+  'motorola': 'https://example.com/services/motorola',
+
+  // Apple Tablets
   'ipad': 'https://example.com/services/ipad',
   'ipad-pro': 'https://example.com/services/ipad-pro',
+  'ipad-mini': 'https://example.com/services/ipad-mini',
+  'ipad-air': 'https://example.com/services/ipad-air',
+
+  // Samsung Tablets
+  'samsung': 'https://example.com/services/samsung-tablet',
+
+  // Apple Laptops
   'macbook': 'https://example.com/services/macbook',
+  'macbook-air': 'https://example.com/services/macbook-air',
+  'macbook-pro': 'https://example.com/services/macbook-pro',
+
+  // Windows Laptops
+  'dell': 'https://example.com/services/dell-laptop',
+  'hp': 'https://example.com/services/hp-laptop',
+  'lenovo': 'https://example.com/services/lenovo-laptop',
+  'asus': 'https://example.com/services/asus-laptop',
+  'acer': 'https://example.com/services/acer-laptop',
+  'microsoft': 'https://example.com/services/microsoft-laptop',
+  'msi': 'https://example.com/services/msi-laptop',
+  'razer': 'https://example.com/services/razer-laptop',
+
+  // Apple Desktops
+  'imac': 'https://example.com/services/imac',
+  'mac-mini': 'https://example.com/services/mac-mini',
+  'mac-studio': 'https://example.com/services/mac-studio',
+
+  // Windows Desktops
+  'dell-alienware': 'https://example.com/services/dell-alienware',
+  'hp-omen': 'https://example.com/services/hp-omen',
+  'asus-rog': 'https://example.com/services/asus-rog',
+  'custom': 'https://example.com/services/custom-pc',
+
+  // Smartwatches
+  'apple-watch': 'https://example.com/services/apple-watch',
+  'galaxy-watch': 'https://example.com/services/galaxy-watch',
+
+  // PlayStation Consoles
   'playstation-5': 'https://example.com/services/playstation-5',
+  'playstation-4': 'https://example.com/services/playstation-4',
+  'playstation-3': 'https://example.com/services/playstation-3',
+
+  // Xbox Consoles
   'xbox-series-x': 'https://example.com/services/xbox-series-x',
+  'xbox-series-s': 'https://example.com/services/xbox-series-s',
+  'xbox-one': 'https://example.com/services/xbox-one',
+  'xbox-360': 'https://example.com/services/xbox-360',
+
+  // Nintendo Consoles
+  'switch': 'https://example.com/services/nintendo-switch',
+  'switch-lite': 'https://example.com/services/nintendo-switch-lite',
+  'switch-2': 'https://example.com/services/nintendo-switch-2',
+
+  // Something Else
+  'something-else': 'https://example.com/forms/something-else',
 
   // Default fallback for unmapped devices
   'default': 'https://example.com/forms/general-repair'
-
-  // Add more device-specific links here as needed
 };
 
 const deviceTypes = Object.keys(deviceHierarchy).map(key => ({
