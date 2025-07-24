@@ -641,7 +641,7 @@ export default function Booking() {
                   <Button
                     onClick={() => console.log('Continue with selection:', selectionPath)}
                     disabled={!canContinue}
-                    className="bg-purple-600 hover:bg-purple-700 text-white px-8"
+                    className="bg-blue-600 hover:bg-blue-700 text-white px-8"
                   >
                     Continue
                   </Button>
