@@ -570,7 +570,7 @@ export default function Booking() {
                   </p>
                 </div>
 
-                <div className="space-y-8">
+                <div className="space-y-4">
                   {/* Show all dropdowns in the hierarchy */}
                   {(() => {
                     const dropdowns = [];
@@ -594,7 +594,7 @@ export default function Booking() {
                               disabled={isDisabled}
                             >
                               <SelectTrigger className={`w-full h-12 border-2 ${isDisabled ? 'border-gray-200 bg-gray-50' : 'border-gray-300'}`}>
-                                <SelectValue placeholder={`Select a ${label.toLowerCase()}`} />
+                                <SelectValue placeholder="Select..." />
                               </SelectTrigger>
                               <SelectContent>
                                 {options.map((option) => (
