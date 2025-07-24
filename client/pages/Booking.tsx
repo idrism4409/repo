@@ -96,58 +96,120 @@ export default function Booking() {
         <div className="flex gap-12">
           {/* Main Content */}
           <div className="flex-1">
-            <div className="mb-12">
-              <h1 className="text-4xl font-normal text-gray-900 mb-4">
-                What can we help you with today?
-              </h1>
-              <p className="text-gray-600">
-                Get a free consultation and fast repair.
-              </p>
-            </div>
+            {step === 'device' && (
+              <>
+                <div className="mb-12">
+                  <h1 className="text-4xl font-normal text-gray-900 mb-4">
+                    What can we help you with today?
+                  </h1>
+                  <p className="text-gray-600">
+                    Get a free consultation and fast repair.
+                  </p>
+                </div>
 
-            {/* Device Selection Grid */}
-            <div className="grid grid-cols-2 gap-6">
-              {deviceTypes.slice(0, 4).map((device) => {
-                const Icon = device.icon;
-                const isSelected = selectedDevice === device.id;
+                {/* Device Selection Grid */}
+                <div className="grid grid-cols-2 gap-6">
+                  {deviceTypes.slice(0, 4).map((device) => {
+                    const Icon = device.icon;
 
-                return (
+                    return (
+                      <Card
+                        key={device.id}
+                        className="p-8 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
+                        onClick={() => handleDeviceSelect(device.id)}
+                      >
+                        <div className="flex flex-col items-center text-center">
+                          <div className="mb-6">
+                            <Icon className="h-16 w-16 text-gray-600" />
+                          </div>
+                          <h3 className="text-xl font-medium text-gray-900">{device.name}</h3>
+                        </div>
+                      </Card>
+                    );
+                  })}
+
+                  {/* Something else card */}
                   <Card
-                    key={device.id}
-                    className={`p-8 cursor-pointer transition-all border-2 ${
-                      isSelected
-                        ? 'border-blue-500 bg-blue-50'
-                        : 'border-gray-200 hover:border-gray-300'
-                    }`}
-                    onClick={() => setSelectedDevice(device.id)}
+                    className="p-8 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
+                    onClick={() => handleDeviceSelect('something-else')}
                   >
                     <div className="flex flex-col items-center text-center">
                       <div className="mb-6">
-                        <Icon className="h-16 w-16 text-gray-600" />
+                        <Settings className="h-16 w-16 text-gray-600" />
                       </div>
-                      <h3 className="text-xl font-medium text-gray-900">{device.name}</h3>
+                      <h3 className="text-xl font-medium text-gray-900">Something else</h3>
                     </div>
                   </Card>
-                );
-              })}
-
-              {/* Something else card */}
-              <Card
-                className={`p-8 cursor-pointer transition-all border-2 ${
-                  selectedDevice === 'something-else'
-                    ? 'border-blue-500 bg-blue-50'
-                    : 'border-gray-200 hover:border-gray-300'
-                }`}
-                onClick={() => setSelectedDevice('something-else')}
-              >
-                <div className="flex flex-col items-center text-center">
-                  <div className="mb-6">
-                    <Settings className="h-16 w-16 text-gray-600" />
-                  </div>
-                  <h3 className="text-xl font-medium text-gray-900">Something else</h3>
                 </div>
-              </Card>
-            </div>
+              </>
+            )}
+
+            {step === 'brand' && selectedDeviceType && (
+              <>
+                <div className="mb-12">
+                  <h1 className="text-4xl font-normal text-gray-900 mb-4">
+                    {selectedDeviceType.question}
+                  </h1>
+                  <p className="text-gray-600">
+                    You're in good hands—we do 50,000 repairs every month.
+                  </p>
+                </div>
+
+                <div className="space-y-8">
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
+                      Brand
+                    </label>
+                    <Select value={selectedBrand} onValueChange={setSelectedBrand}>
+                      <SelectTrigger className="w-full h-12 border-2 border-gray-300">
+                        <SelectValue placeholder="Select a brand" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {selectedDeviceType.brands.map((brand) => (
+                          <SelectItem key={brand} value={brand}>
+                            {brand}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+
+                  <div className="text-sm text-gray-600">
+                    Is this device covered by a protection plan?{' '}
+                    <button className="text-blue-600 underline">
+                      Start a claim
+                    </button>{' '}
+                    for the best price.
+                  </div>
+
+                  <div className="text-sm text-gray-600">
+                    Have questions?{' '}
+                    <button className="text-blue-600 underline">
+                      Learn more.
+                    </button>
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between mt-12">
+                  <Button
+                    variant="ghost"
+                    onClick={handleBack}
+                    className="flex items-center"
+                  >
+                    <ArrowLeft className="h-4 w-4 mr-2" />
+                    Back
+                  </Button>
+
+                  <Button
+                    onClick={handleContinue}
+                    disabled={!selectedBrand}
+                    className="bg-purple-600 hover:bg-purple-700 text-white px-8"
+                  >
+                    Continue
+                  </Button>
+                </div>
+              </>
+            )}
           </div>
 
           {/* Sidebar */}
