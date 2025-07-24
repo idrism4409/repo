@@ -516,8 +516,8 @@ export default function Booking() {
           <div className="flex-1">
             {selectionPath.length === 0 ? (
               <>
-                <div className="mb-12">
-                  <h1 className="text-4xl font-normal text-gray-900 mb-4">
+                <div className="mb-8 sm:mb-12">
+                  <h1 className="text-2xl sm:text-3xl lg:text-4xl font-normal text-gray-900 mb-4">
                     {getQuestion()}
                   </h1>
                   <p className="text-gray-600">
