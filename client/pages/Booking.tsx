@@ -220,11 +220,25 @@ export default function Booking() {
 
               <div className="flex items-start mb-6">
                 <div className="w-16 h-16 bg-gray-100 rounded-lg mr-4 flex items-center justify-center">
-                  <Settings className="h-8 w-8 text-gray-600" />
+                  {selectedDeviceType ? (
+                    <selectedDeviceType.icon className="h-8 w-8 text-gray-600" />
+                  ) : (
+                    <Settings className="h-8 w-8 text-gray-600" />
+                  )}
                 </div>
                 <div>
                   <h3 className="font-medium text-gray-900">Device repair</h3>
-                  <p className="text-sm text-gray-600">Fast, affordable, reliable</p>
+                  <p className="text-sm text-gray-600">
+                    {selectedDeviceType ? selectedDeviceType.name : 'Other Device'}
+                  </p>
+                  {step === 'brand' && selectedBrand && (
+                    <p className="text-xs text-gray-500 mt-1">{selectedBrand}</p>
+                  )}
+                  {step === 'brand' && (
+                    <button className="text-xs text-blue-600 underline mt-1">
+                      Change
+                    </button>
+                  )}
                 </div>
               </div>
             </div>
