@@ -528,7 +528,21 @@ export default function Booking() {
                 {/* Device Category Grid */}
                 <div className="grid grid-cols-2 gap-3 sm:gap-4">
                   {deviceTypes.slice(0, 4).map((device) => {
-                    const Icon = device.icon;
+                    const getDeviceImage = (deviceId: string) => {
+                      switch(deviceId) {
+                        case 'smartphones':
+                          return 'https://images.pexels.com/photos/9403817/pexels-photo-9403817.jpeg';
+                        case 'tablets':
+                          return 'https://images.pexels.com/photos/5946167/pexels-photo-5946167.jpeg';
+                        case 'computers':
+                          return 'https://images.pexels.com/photos/29283981/pexels-photo-29283981.jpeg';
+                        case 'smartwatches':
+                          return 'https://images.pexels.com/photos/12564670/pexels-photo-12564670.jpeg';
+                        default:
+                          return 'https://images.pexels.com/photos/14642112/pexels-photo-14642112.jpeg';
+                      }
+                    };
+
                     return (
                       <Card
                         key={device.id}
@@ -537,7 +551,11 @@ export default function Booking() {
                       >
                         <div className="flex flex-col items-center text-center">
                           <div className="mb-3 sm:mb-4">
-                            <Icon className="h-10 w-10 sm:h-12 sm:w-12 text-gray-600" />
+                            <img
+                              src={getDeviceImage(device.id)}
+                              alt={device.name}
+                              className="h-10 w-10 sm:h-12 sm:w-12 object-cover rounded-lg shadow-sm"
+                            />
                           </div>
                           <h3 className="text-sm sm:text-base font-medium text-gray-900">{device.name}</h3>
                         </div>
