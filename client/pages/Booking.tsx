@@ -570,7 +570,11 @@ export default function Booking() {
                   >
                     <div className="flex flex-col items-center text-center">
                       <div className="mb-3 sm:mb-4">
-                        <Settings className="h-10 w-10 sm:h-12 sm:w-12 text-gray-600" />
+                        <img
+                          src="https://images.pexels.com/photos/25626519/pexels-photo-25626519.jpeg"
+                          alt="Something else"
+                          className="h-10 w-10 sm:h-12 sm:w-12 object-cover rounded-lg shadow-sm"
+                        />
                       </div>
                       <h3 className="text-sm sm:text-base font-medium text-gray-900">Something else</h3>
                     </div>
