@@ -54,236 +54,135 @@ export default function Booking() {
   const [selectedDevice, setSelectedDevice] = useState<string | null>(null);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-50">
-      {/* Header */}
-      <header className="bg-white shadow-sm border-b">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-3">
-              <div className="bg-primary rounded-lg p-2">
-                <Wrench className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <h1 className="text-xl font-bold text-foreground">Downtown Mobile</h1>
-                <p className="text-sm text-muted-foreground">Phone Repair Experts</p>
-              </div>
-            </div>
-            <Button variant="outline" size="sm">
-              <Phone className="h-4 w-4 mr-2" />
-              Call Now
-            </Button>
+    <div className="min-h-screen bg-gray-50">
+      {/* Header with logo */}
+      <header className="bg-white border-b">
+        <div className="max-w-7xl mx-auto px-6 py-4">
+          <div className="text-xl font-bold text-gray-900">
+            downtownmobile
+            <div className="text-xs text-gray-500 font-normal">by downtown mobile</div>
           </div>
         </div>
       </header>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="grid lg:grid-cols-3 gap-8">
+      <div className="max-w-7xl mx-auto px-6 py-12">
+        <div className="flex gap-12">
           {/* Main Content */}
-          <div className="lg:col-span-2">
-            <div className="mb-8">
-              <h2 className="text-3xl font-bold text-foreground mb-3">
-                What device needs repair today?
-              </h2>
-              <p className="text-lg text-muted-foreground">
-                Get expert repair service with fast turnaround and warranty protection.
+          <div className="flex-1">
+            <div className="mb-12">
+              <h1 className="text-4xl font-normal text-gray-900 mb-4">
+                What can we help you with today?
+              </h1>
+              <p className="text-gray-600">
+                Get a free consultation and fast repair.
               </p>
             </div>
 
-            {/* Navigation Breadcrumb */}
-            {step !== 'category' && (
-              <div className="flex items-center space-x-2 mb-6">
-                <Button variant="ghost" size="sm" onClick={handleBack}>
-                  <ArrowLeft className="h-4 w-4 mr-2" />
-                  Back
-                </Button>
-                <span className="text-sm text-muted-foreground">
-                  {selectedCategoryData?.name}
-                  {selectedBrandData && (
-                    <>
-                      <ChevronRight className="h-4 w-4 inline mx-1" />
-                      {selectedBrandData.name}
-                    </>
-                  )}
-                </span>
-              </div>
-            )}
+            {/* Device Selection Grid */}
+            <div className="grid grid-cols-2 gap-6">
+              {deviceTypes.slice(0, 4).map((device) => {
+                const Icon = device.icon;
+                const isSelected = selectedDevice === device.id;
 
-            {/* Category Selection */}
-            {step === 'category' && (
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
-                {deviceTypes.map((device) => {
-                  const Icon = device.icon;
-
-                  return (
-                    <Card
-                      key={device.id}
-                      className="relative p-6 cursor-pointer transition-all hover:shadow-lg hover:border-primary/50"
-                      onClick={() => handleCategorySelect(device.id)}
-                    >
-                      {device.popular && (
-                        <Badge className="absolute -top-2 right-4 bg-orange-500 hover:bg-orange-600">
-                          Popular
-                        </Badge>
-                      )}
-                      <div className="flex flex-col items-center text-center">
-                        <div className="mb-4 p-3 rounded-lg bg-muted">
-                          <Icon className="h-8 w-8" />
-                        </div>
-                        <h3 className="text-lg font-semibold mb-2">{device.name}</h3>
-                        <p className="text-sm text-muted-foreground mb-3">{device.description}</p>
-                        <div className="flex items-center text-primary text-sm font-medium">
-                          Select <ChevronRight className="h-4 w-4 ml-1" />
-                        </div>
-                      </div>
-                    </Card>
-                  );
-                })}
-              </div>
-            )}
-
-            {/* Brand Selection */}
-            {step === 'brand' && selectedCategoryData && (
-              <div className="grid sm:grid-cols-2 gap-4 mb-8">
-                {selectedCategoryData.brands.map((brand) => (
+                return (
                   <Card
-                    key={brand.id}
-                    className="p-6 cursor-pointer transition-all hover:shadow-lg hover:border-primary/50"
-                    onClick={() => handleBrandSelect(brand.id)}
+                    key={device.id}
+                    className={`p-8 cursor-pointer transition-all border-2 ${
+                      isSelected
+                        ? 'border-blue-500 bg-blue-50'
+                        : 'border-gray-200 hover:border-gray-300'
+                    }`}
+                    onClick={() => setSelectedDevice(device.id)}
                   >
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <h3 className="text-lg font-semibold mb-2">{brand.name}</h3>
-                        <p className="text-sm text-muted-foreground">
-                          {brand.models.length} models available
-                        </p>
+                    <div className="flex flex-col items-center text-center">
+                      <div className="mb-6">
+                        <Icon className="h-16 w-16 text-gray-600" />
                       </div>
-                      <ChevronRight className="h-5 w-5 text-primary" />
+                      <h3 className="text-xl font-medium text-gray-900">{device.name}</h3>
                     </div>
                   </Card>
-                ))}
-              </div>
-            )}
+                );
+              })}
 
-            {/* Model Selection */}
-            {step === 'model' && selectedBrandData && (
-              <div className="mb-8">
-                <h3 className="text-xl font-semibold mb-4">Select Your {selectedBrandData.name} Model</h3>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 max-h-96 overflow-y-auto">
-                  {selectedBrandData.models.map((model) => (
-                    <Card
-                      key={model}
-                      className={`p-4 cursor-pointer transition-all hover:shadow-lg ${
-                        selectedModel === model
-                          ? 'ring-2 ring-primary border-primary bg-primary/5'
-                          : 'hover:border-primary/50'
-                      }`}
-                      onClick={() => handleModelSelect(model)}
-                    >
-                      <div className="flex items-center justify-between">
-                        <span className="font-medium">{model}</span>
-                        {selectedModel === model && (
-                          <CheckCircle className="h-5 w-5 text-green-500" />
-                        )}
-                      </div>
-                    </Card>
-                  ))}
+              {/* Something else card */}
+              <Card
+                className={`p-8 cursor-pointer transition-all border-2 ${
+                  selectedDevice === 'something-else'
+                    ? 'border-blue-500 bg-blue-50'
+                    : 'border-gray-200 hover:border-gray-300'
+                }`}
+                onClick={() => setSelectedDevice('something-else')}
+              >
+                <div className="flex flex-col items-center text-center">
+                  <div className="mb-6">
+                    <Settings className="h-16 w-16 text-gray-600" />
+                  </div>
+                  <h3 className="text-xl font-medium text-gray-900">Something else</h3>
                 </div>
-              </div>
-            )}
-
-            {/* Confirmation */}
-            {selectedModel && (
-              <Card className="p-6 border-2 border-primary/20 bg-primary/5">
-                <h3 className="text-lg font-semibold mb-4 flex items-center">
-                  <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                  Device Selected
-                </h3>
-                <div className="mb-4">
-                  <p className="text-sm text-muted-foreground mb-1">Selected Device:</p>
-                  <p className="font-medium">{selectedBrandData?.name} - {selectedModel}</p>
-                </div>
-                <p className="text-muted-foreground mb-4">
-                  Perfect! Our certified technicians specialize in {selectedCategoryData?.name.toLowerCase()} repairs and have extensive experience with {selectedBrandData?.name} devices.
-                </p>
-                <Button className="w-full sm:w-auto" size="lg">
-                  Continue to Appointment Details
-                </Button>
               </Card>
-            )}
+            </div>
           </div>
 
           {/* Sidebar */}
-          <div className="space-y-6">
-            {/* Summary Card */}
-            <Card className="p-6">
-              <h3 className="text-lg font-semibold mb-4">Booking Summary</h3>
+          <div className="w-80 space-y-8">
+            {/* Summary */}
+            <div>
+              <h2 className="text-xl font-medium text-gray-900 mb-6">Summary</h2>
+
+              <div className="flex items-start mb-6">
+                <div className="w-16 h-16 bg-gray-100 rounded-lg mr-4 flex items-center justify-center">
+                  <Settings className="h-8 w-8 text-gray-600" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-gray-900">Device repair</h3>
+                  <p className="text-sm text-gray-600">Fast, affordable, reliable</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Visit details */}
+            <div>
+              <h2 className="text-xl font-medium text-gray-900 mb-6">Visit details</h2>
+
               <div className="space-y-4">
-                <div className="flex items-start text-sm">
-                  <Wrench className="h-4 w-4 text-primary mr-3 mt-0.5" />
-                  <div className="flex-1">
-                    <span className="text-muted-foreground">Device:</span>
-                    <div className="ml-2 font-medium">
-                      {selectedModel ? (
-                        <div>
-                          <div>{selectedBrandData?.name}</div>
-                          <div className="text-xs text-muted-foreground">{selectedModel}</div>
-                        </div>
-                      ) : (
-                        'To be selected'
-                      )}
-                    </div>
-                  </div>
+                <div className="flex items-center text-gray-600">
+                  <MapPin className="h-5 w-5 mr-3" />
+                  <span>Store location</span>
                 </div>
-                <div className="flex items-center text-sm">
-                  <MapPin className="h-4 w-4 text-primary mr-3" />
-                  <span className="text-muted-foreground">Location:</span>
-                  <span className="ml-2 font-medium">Downtown Location</span>
+                <div className="flex items-center text-gray-600">
+                  <Clock className="h-5 w-5 mr-3" />
+                  <span>Date and time</span>
                 </div>
-                <div className="flex items-center text-sm">
-                  <Clock className="h-4 w-4 text-primary mr-3" />
-                  <span className="text-muted-foreground">Timing:</span>
-                  <span className="ml-2 font-medium">To be selected</span>
+                <div className="flex items-center text-gray-600">
+                  <MessageCircle className="h-5 w-5 mr-3" />
+                  <span>Contact details</span>
                 </div>
               </div>
-              
-              <Separator className="my-4" />
-              
-              <div className="space-y-2">
-                <div className="flex justify-between text-sm">
-                  <span>Diagnostic Fee</span>
-                  <span className="text-green-600 font-medium">FREE</span>
-                </div>
-                <div className="flex justify-between text-sm">
-                  <span>Repair Cost</span>
-                  <span>After diagnosis</span>
-                </div>
-              </div>
-            </Card>
+            </div>
 
-            {/* Benefits Card */}
-            <Card className="p-6">
-              <h3 className="text-lg font-semibold mb-4">Why Choose Us?</h3>
+            {/* About our repairs */}
+            <div>
+              <h2 className="text-xl font-medium text-gray-900 mb-6">About our repairs</h2>
+
               <div className="space-y-3">
-                {repairBenefits.map((benefit, index) => (
-                  <div key={index} className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
-                    <span className="text-sm text-muted-foreground">{benefit}</span>
-                  </div>
-                ))}
+                <div className="flex items-center">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                  <span className="text-gray-700">1-year limited warranty</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                  <span className="text-gray-700">Fast turnaround</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                  <span className="text-gray-700">Free diagnostics</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                  <span className="text-gray-700">Low price guarantee</span>
+                </div>
               </div>
-            </Card>
-
-            {/* Contact Card */}
-            <Card className="p-6 bg-primary text-white">
-              <h3 className="text-lg font-semibold mb-2">Need Help?</h3>
-              <p className="text-sm opacity-90 mb-4">
-                Call us for immediate assistance or urgent repairs.
-              </p>
-              <Button variant="secondary" className="w-full">
-                <Phone className="h-4 w-4 mr-2" />
-                (555) 123-REPAIR
-              </Button>
-            </Card>
+            </div>
           </div>
         </div>
       </div>
