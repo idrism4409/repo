@@ -399,6 +399,79 @@ export default function Booking() {
     return rootCategory?.icon || Settings;
   };
 
+  const getOptionsForLevel = (level: number): Array<{id: string, name: string}> => {
+    if (level === 1) {
+      // Brand level - get options for the selected category
+      if (selectionPath.length >= 1) {
+        const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
+        if (category?.children) {
+          return Object.keys(category.children).map(key => ({
+            id: key,
+            name: category.children![key].name
+          }));
+        }
+      }
+    } else if (level === 2) {
+      // Series level - get options for the selected brand
+      if (selectionPath.length >= 2) {
+        const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
+        const brand = category?.children?.[selectionPath[1]];
+        if (brand?.children) {
+          return Object.keys(brand.children).map(key => ({
+            id: key,
+            name: brand.children![key].name
+          }));
+        }
+      }
+    } else if (level === 3) {
+      // Model level - get options for the selected series
+      if (selectionPath.length >= 3) {
+        const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
+        const brand = category?.children?.[selectionPath[1]];
+        const series = brand?.children?.[selectionPath[2]];
+        if (series?.children) {
+          return Object.keys(series.children).map(key => ({
+            id: key,
+            name: series.children![key].name
+          }));
+        }
+      }
+    } else if (level === 4) {
+      // Variant level - get options for the selected model
+      if (selectionPath.length >= 4) {
+        const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
+        const brand = category?.children?.[selectionPath[1]];
+        const series = brand?.children?.[selectionPath[2]];
+        const model = series?.children?.[selectionPath[3]];
+        if (model?.children) {
+          return Object.keys(model.children).map(key => ({
+            id: key,
+            name: model.children![key].name
+          }));
+        }
+      }
+    }
+
+    return [];
+  };
+
+  const handleSelectionAtLevel = (level: number, value: string) => {
+    // Truncate the path to the current level and add the new selection
+    const newPath = [...selectionPath.slice(0, level), value];
+    const newSelections = { ...currentSelections };
+
+    // Clear selections after this level
+    for (let i = level; i <= 4; i++) {
+      delete newSelections[i];
+    }
+
+    // Set the new selection
+    newSelections[level] = value;
+
+    setSelectionPath(newPath);
+    setCurrentSelections(newSelections);
+  };
+
   const canContinue = isCurrentLevelFinal() && selectionPath.length > 0;
 
   return (
