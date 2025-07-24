@@ -354,6 +354,52 @@ const deviceHierarchy = {
   }
 };
 
+// Device-specific form links - Add your own URLs here
+const deviceFormLinks: Record<string, string> = {
+  // iPhone 16 Series
+  'iphone-16-pro-max': 'https://example.com/services/iphone-16-pro-max',
+  'iphone-16-pro': 'https://example.com/services/iphone-16-pro',
+  'iphone-16-plus': 'https://example.com/services/iphone-16-plus',
+  'iphone-16': 'https://example.com/services/iphone-16',
+  'iphone-16e': 'https://example.com/services/iphone-16e',
+
+  // iPhone 15 Series
+  'iphone-15-pro-max': 'https://example.com/services/iphone-15-pro-max',
+  'iphone-15-pro': 'https://example.com/services/iphone-15-pro',
+  'iphone-15-plus': 'https://example.com/services/iphone-15-plus',
+  'iphone-15': 'https://example.com/services/iphone-15',
+
+  // iPhone 14 Series
+  'iphone-14-pro-max': 'https://example.com/services/iphone-14-pro-max',
+  'iphone-14-pro': 'https://example.com/services/iphone-14-pro',
+  'iphone-14-plus': 'https://example.com/services/iphone-14-plus',
+  'iphone-14': 'https://example.com/services/iphone-14',
+
+  // Samsung Galaxy S25 Series
+  'galaxy-s25': 'https://example.com/services/galaxy-s25',
+  'galaxy-s25-plus': 'https://example.com/services/galaxy-s25-plus',
+  'galaxy-s25-ultra': 'https://example.com/services/galaxy-s25-ultra',
+
+  // Samsung Galaxy S24 Series
+  'galaxy-s24': 'https://example.com/services/galaxy-s24',
+  'galaxy-s24-plus': 'https://example.com/services/galaxy-s24-plus',
+  'galaxy-s24-ultra': 'https://example.com/services/galaxy-s24-ultra',
+
+  // Other devices (examples)
+  'google-pixel': 'https://example.com/forms/google-pixel',
+  'motorola': 'https://example.com/forms/motorola',
+  'ipad': 'https://example.com/services/ipad',
+  'ipad-pro': 'https://example.com/services/ipad-pro',
+  'macbook': 'https://example.com/services/macbook',
+  'playstation-5': 'https://example.com/services/playstation-5',
+  'xbox-series-x': 'https://example.com/services/xbox-series-x',
+
+  // Default fallback for unmapped devices
+  'default': 'https://example.com/forms/general-repair'
+
+  // Add more device-specific links here as needed
+};
+
 const deviceTypes = Object.keys(deviceHierarchy).map(key => ({
   id: key,
   ...deviceHierarchy[key as keyof typeof deviceHierarchy]
