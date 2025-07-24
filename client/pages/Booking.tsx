@@ -156,6 +156,65 @@ const deviceHierarchy = {
               'galaxy-s21-ultra': { name: 'Galaxy S21 Ultra', final: true },
               'galaxy-s21-fe': { name: 'Galaxy S21 FE', final: true }
             }
+          },
+          'galaxy-s20-series': {
+            name: 'Galaxy S20 Series',
+            children: {
+              'galaxy-s20': { name: 'Galaxy S20', final: true },
+              'galaxy-s20-plus': { name: 'Galaxy S20+', final: true },
+              'galaxy-s20-ultra': { name: 'Galaxy S20 Ultra', final: true },
+              'galaxy-s20-fe': { name: 'Galaxy S20 FE', final: true }
+            }
+          },
+          'galaxy-s10-series': {
+            name: 'Galaxy S10 Series',
+            children: {
+              'galaxy-s10': { name: 'Galaxy S10', final: true },
+              'galaxy-s10-plus': { name: 'Galaxy S10+', final: true },
+              'galaxy-s10e': { name: 'Galaxy S10e', final: true },
+              'galaxy-s10-5g': { name: 'Galaxy S10 5G', final: true },
+              'galaxy-s10-lite': { name: 'Galaxy S10 Lite', final: true }
+            }
+          },
+          'galaxy-s9-series': {
+            name: 'Galaxy S9 Series',
+            children: {
+              'galaxy-s9': { name: 'Galaxy S9', final: true },
+              'galaxy-s9-plus': { name: 'Galaxy S9+', final: true }
+            }
+          },
+          'galaxy-s8-series': {
+            name: 'Galaxy S8 Series',
+            children: {
+              'galaxy-s8': { name: 'Galaxy S8', final: true },
+              'galaxy-s8-plus': { name: 'Galaxy S8+', final: true },
+              'galaxy-s8-active': { name: 'Galaxy S8 Active', final: true }
+            }
+          },
+          'galaxy-s7-series': {
+            name: 'Galaxy S7 Series',
+            children: {
+              'galaxy-s7': { name: 'Galaxy S7', final: true },
+              'galaxy-s7-edge': { name: 'Galaxy S7 Edge', final: true },
+              'galaxy-s7-active': { name: 'Galaxy S7 Active', final: true }
+            }
+          },
+          'galaxy-s22-series': {
+            name: 'Galaxy S22 Series',
+            children: {
+              'galaxy-s22': { name: 'Galaxy S22', final: true },
+              'galaxy-s22-plus': { name: 'Galaxy S22+', final: true },
+              'galaxy-s22-ultra': { name: 'Galaxy S22 Ultra', final: true }
+            }
+          },
+          'galaxy-s21-series': {
+            name: 'Galaxy S21 Series',
+            children: {
+              'galaxy-s21': { name: 'Galaxy S21', final: true },
+              'galaxy-s21-plus': { name: 'Galaxy S21+', final: true },
+              'galaxy-s21-ultra': { name: 'Galaxy S21 Ultra', final: true },
+              'galaxy-s21-fe': { name: 'Galaxy S21 FE', final: true }
+            }
           }
         }
       },
