@@ -936,17 +936,60 @@ export default function Booking() {
               <h2 className="text-xl font-medium text-gray-900 mb-6">Visit details</h2>
 
               <div className="space-y-4">
-                <div className="flex items-center text-gray-600">
-                  <MapPin className="h-5 w-5 mr-3" />
-                  <span>Store location</span>
+                <div className="flex items-start text-gray-600">
+                  <MapPin className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <div className="font-medium text-gray-900">Downtown Mobile</div>
+                    <div className="text-sm">520 East Main Street, STE B</div>
+                    <div className="text-sm">Turlock, California 95380</div>
+                    <button className="text-sm text-blue-600 underline mt-1">Get directions</button>
+                  </div>
                 </div>
-                <div className="flex items-center text-gray-600">
-                  <Clock className="h-5 w-5 mr-3" />
-                  <span>Date and time</span>
+                <div className="flex items-start text-gray-600">
+                  <Clock className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <div className="font-medium text-gray-900 mb-2">Business Hours</div>
+                    <div className="text-sm space-y-1">
+                      <div className="flex justify-between">
+                        <span>Monday</span>
+                        <span>10:15 AM - 5:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Tuesday</span>
+                        <span>10:15 AM - 5:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Wednesday</span>
+                        <span>10:15 AM - 5:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Thursday</span>
+                        <span>10:15 AM - 5:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Friday</span>
+                        <span>2:00 PM - 5:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Saturday</span>
+                        <span>10:15 AM - 5:00 PM</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Sunday</span>
+                        <span className="text-red-600">Closed</span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div className="flex items-center text-gray-600">
-                  <MessageCircle className="h-5 w-5 mr-3" />
-                  <span>Contact details</span>
+                <div className="flex items-start text-gray-600">
+                  <MessageCircle className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <div className="font-medium text-gray-900">Contact Us</div>
+                    <div className="text-sm space-y-1">
+                      <div>(209) 585-1104</div>
+                      <div>mobiledowntown@gmail.com</div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
