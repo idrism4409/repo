@@ -3,43 +3,158 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
-import { 
-  Smartphone, 
-  Tablet, 
-  Laptop, 
-  Gamepad2, 
-  Clock, 
-  MapPin, 
-  Phone, 
+import {
+  Smartphone,
+  Tablet,
+  Laptop,
+  Gamepad2,
+  Clock,
+  MapPin,
+  Phone,
   CheckCircle,
-  Wrench
+  Wrench,
+  Watch,
+  Monitor,
+  ChevronRight,
+  ArrowLeft
 } from 'lucide-react';
 
 const deviceTypes = [
   {
-    id: 'phone',
-    name: 'Phone',
+    id: 'smartphones',
+    name: 'Smartphones',
     icon: Smartphone,
-    description: 'iPhone, Samsung, Google Pixel',
-    popular: true
+    description: 'iPhone, Samsung Galaxy, Google Pixel, Motorola',
+    popular: true,
+    brands: [
+      {
+        id: 'apple',
+        name: 'Apple (iPhone)',
+        models: [
+          'iPhone 16 Pro Max', 'iPhone 16 Pro', 'iPhone 16 Plus', 'iPhone 16', 'iPhone 16e',
+          'iPhone 15 Pro Max', 'iPhone 15 Pro', 'iPhone 15 Plus', 'iPhone 15',
+          'iPhone 14 Pro Max', 'iPhone 14 Pro', 'iPhone 14 Plus', 'iPhone 14',
+          'iPhone 13 Pro Max', 'iPhone 13 Pro', 'iPhone 13', 'iPhone 13 mini',
+          'iPhone 12 Pro Max', 'iPhone 12 Pro', 'iPhone 12', 'iPhone 12 mini',
+          'iPhone 11 Pro Max', 'iPhone 11 Pro', 'iPhone 11',
+          'iPhone XR', 'iPhone XS Max', 'iPhone XS', 'iPhone X',
+          'iPhone 8 Plus', 'iPhone 8', 'iPhone 7 Plus', 'iPhone 7',
+          'iPhone SE (3rd gen)', 'iPhone SE (2nd gen)', 'iPhone SE (1st gen)'
+        ]
+      },
+      {
+        id: 'samsung',
+        name: 'Samsung Galaxy',
+        models: [
+          'Galaxy S25', 'Galaxy S25+', 'Galaxy S25 Ultra',
+          'Galaxy S24', 'Galaxy S24+', 'Galaxy S24 Ultra',
+          'Galaxy S23', 'Galaxy S23+', 'Galaxy S23 Ultra', 'Galaxy S23 FE',
+          'Galaxy S22', 'Galaxy S22+', 'Galaxy S22 Ultra',
+          'Galaxy S21', 'Galaxy S21+', 'Galaxy S21 Ultra', 'Galaxy S21 FE',
+          'Galaxy S20', 'Galaxy S20+', 'Galaxy S20 Ultra', 'Galaxy S20 FE',
+          'Galaxy S10', 'Galaxy S10+', 'Galaxy S10e', 'Galaxy S10 5G', 'Galaxy S10 Lite',
+          'Galaxy S9', 'Galaxy S9+', 'Galaxy S8', 'Galaxy S8+', 'Galaxy S8 Active',
+          'Galaxy S7', 'Galaxy S7 Edge', 'Galaxy S7 Active'
+        ]
+      },
+      {
+        id: 'google',
+        name: 'Google Pixel',
+        models: ['All Pixel Models']
+      },
+      {
+        id: 'motorola',
+        name: 'Motorola',
+        models: ['All Motorola Models']
+      }
+    ]
   },
   {
-    id: 'tablet',
-    name: 'Tablet',
+    id: 'tablets',
+    name: 'Tablets',
     icon: Tablet,
-    description: 'iPad, Samsung Tab, Surface'
+    description: 'iPad, Samsung Galaxy Tab, Surface',
+    brands: [
+      {
+        id: 'apple',
+        name: 'Apple iPad',
+        models: ['iPad', 'iPad Pro', 'iPad Mini', 'iPad Air']
+      },
+      {
+        id: 'samsung',
+        name: 'Samsung',
+        models: ['Galaxy Tab Series']
+      }
+    ]
   },
   {
-    id: 'laptop',
-    name: 'Laptop',
+    id: 'computers',
+    name: 'Computers',
     icon: Laptop,
-    description: 'MacBook, Windows, Chromebook'
+    description: 'MacBook, Windows Laptops, iMac, Custom PCs',
+    brands: [
+      {
+        id: 'apple-laptops',
+        name: 'Apple MacBook',
+        models: ['MacBook', 'MacBook Air', 'MacBook Pro']
+      },
+      {
+        id: 'windows-laptops',
+        name: 'Windows Laptops',
+        models: ['Dell', 'HP', 'Lenovo', 'ASUS', 'Acer', 'Microsoft', 'MSI', 'Razer']
+      },
+      {
+        id: 'apple-desktops',
+        name: 'Apple Desktop',
+        models: ['iMac', 'Mac Mini', 'Mac Studio']
+      },
+      {
+        id: 'windows-desktops',
+        name: 'Windows Desktop',
+        models: ['Dell (Alienware)', 'HP (OMEN)', 'ASUS (ROG)', 'Acer', 'Custom Builds']
+      }
+    ]
   },
   {
-    id: 'console',
-    name: 'Game Console',
+    id: 'smartwatches',
+    name: 'Smartwatches',
+    icon: Watch,
+    description: 'Apple Watch, Samsung Galaxy Watch',
+    brands: [
+      {
+        id: 'apple',
+        name: 'Apple',
+        models: ['Apple Watch (All Series)']
+      },
+      {
+        id: 'samsung',
+        name: 'Samsung',
+        models: ['Galaxy Watch']
+      }
+    ]
+  },
+  {
+    id: 'consoles',
+    name: 'Game Consoles',
     icon: Gamepad2,
-    description: 'PlayStation, Xbox, Nintendo Switch'
+    description: 'PlayStation, Xbox, Nintendo Switch',
+    brands: [
+      {
+        id: 'playstation',
+        name: 'PlayStation',
+        models: ['PlayStation 5', 'PlayStation 4', 'PlayStation 3']
+      },
+      {
+        id: 'xbox',
+        name: 'Xbox',
+        models: ['Xbox Series X', 'Xbox Series S', 'Xbox One', 'Xbox 360']
+      },
+      {
+        id: 'nintendo',
+        name: 'Nintendo',
+        models: ['Switch', 'Switch Lite', 'Switch 2']
+      }
+    ]
   }
 ];
 
