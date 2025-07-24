@@ -257,7 +257,7 @@ export default function Booking() {
 
                   <Button
                     onClick={handleContinue}
-                    disabled={!selectedBrand}
+                    disabled={!canContinue}
                     className="bg-purple-600 hover:bg-purple-700 text-white px-8"
                   >
                     Continue
