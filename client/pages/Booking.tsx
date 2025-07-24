@@ -532,14 +532,14 @@ export default function Booking() {
                     return (
                       <Card
                         key={device.id}
-                        className="p-8 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
+                        className="p-6 sm:p-8 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
                         onClick={() => handleSelection(device.id)}
                       >
                         <div className="flex flex-col items-center text-center">
-                          <div className="mb-6">
-                            <Icon className="h-16 w-16 text-gray-600" />
+                          <div className="mb-4 sm:mb-6">
+                            <Icon className="h-12 w-12 sm:h-16 sm:w-16 text-gray-600" />
                           </div>
-                          <h3 className="text-xl font-medium text-gray-900">{device.name}</h3>
+                          <h3 className="text-lg sm:text-xl font-medium text-gray-900">{device.name}</h3>
                         </div>
                       </Card>
                     );
