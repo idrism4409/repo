@@ -873,17 +873,9 @@ export default function Booking() {
                   })()}
 
                   <div className="text-sm text-gray-600">
-                    Is this device covered by a protection plan?{' '}
-                    <button className="text-blue-600 underline">
-                      Start a claim
-                    </button>{' '}
-                    for the best price.
-                  </div>
-
-                  <div className="text-sm text-gray-600">
                     Have questions?{' '}
                     <button className="text-blue-600 underline">
-                      Learn more.
+                      Contact us.
                     </button>
                   </div>
                 </div>
