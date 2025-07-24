@@ -651,7 +651,7 @@ export default function Booking() {
           </div>
 
           {/* Sidebar */}
-          <div className="w-80 space-y-8">
+          <div className="w-full lg:w-80 space-y-6 lg:space-y-8">
             {/* Summary */}
             <div>
               <h2 className="text-xl font-medium text-gray-900 mb-6">Summary</h2>
