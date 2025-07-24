@@ -722,7 +722,7 @@ export default function Booking() {
                   </Button>
 
                   <Button
-                    onClick={() => console.log('Continue with selection:', selectionPath)}
+                    onClick={() => window.location.href = 'https://forms.gle/your-google-forms-link'}
                     disabled={!canContinue}
                     className="bg-blue-600 hover:bg-blue-700 text-white px-8"
                   >
