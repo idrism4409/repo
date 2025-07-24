@@ -11,8 +11,10 @@ import {
   MapPin,
   MessageCircle,
   CheckCircle,
-  Settings
+  Settings,
+  ArrowLeft
 } from 'lucide-react';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 
 const deviceTypes = [
   {
