@@ -527,7 +527,7 @@ export default function Booking() {
 
                 {/* Device Category Grid */}
                 <div className="grid grid-cols-2 gap-3 sm:gap-4">
-                  {deviceTypes.slice(0, 4).map((device) => {
+                  {deviceTypes.slice(0, 5).map((device) => {
                     const getDeviceImage = (deviceId: string) => {
                       switch(deviceId) {
                         case 'smartphones':
