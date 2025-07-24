@@ -538,8 +538,10 @@ export default function Booking() {
                           return 'https://images.pexels.com/photos/29283981/pexels-photo-29283981.jpeg';
                         case 'smartwatches':
                           return 'https://images.pexels.com/photos/12564670/pexels-photo-12564670.jpeg';
-                        default:
+                        case 'game-consoles':
                           return 'https://images.pexels.com/photos/14642112/pexels-photo-14642112.jpeg';
+                        default:
+                          return 'https://images.pexels.com/photos/25626519/pexels-photo-25626519.jpeg';
                       }
                     };
 
