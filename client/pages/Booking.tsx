@@ -502,8 +502,8 @@ export default function Booking() {
     <div className="min-h-screen bg-gray-50">
       {/* Header with logo */}
       <header className="bg-white border-b">
-        <div className="max-w-7xl mx-auto px-6 py-4">
-          <div className="text-xl font-bold text-gray-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
+          <div className="text-lg sm:text-xl font-bold text-gray-900">
             downtownmobile
             <div className="text-xs text-gray-500 font-normal">by downtown mobile</div>
           </div>
