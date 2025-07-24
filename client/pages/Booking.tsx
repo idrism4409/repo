@@ -22,35 +22,59 @@ const deviceTypes = [
     name: 'Phone',
     icon: Smartphone,
     question: 'What kind of phone is it?',
-    brands: ['iPhone', 'Samsung Galaxy', 'Google Pixel', 'Other Device']
+    brands: {
+      'iPhone': ['iPhone 16 Pro Max', 'iPhone 16 Pro', 'iPhone 16 Plus', 'iPhone 16', 'iPhone 15 Pro Max', 'iPhone 15 Pro', 'iPhone 15 Plus', 'iPhone 15', 'iPhone 14 Pro Max', 'iPhone 14 Pro', 'iPhone 14 Plus', 'iPhone 14', 'iPhone 13 Pro Max', 'iPhone 13 Pro', 'iPhone 13', 'iPhone 13 mini', 'iPhone 12 Pro Max', 'iPhone 12 Pro', 'iPhone 12', 'iPhone 12 mini', 'iPhone 11 Pro Max', 'iPhone 11 Pro', 'iPhone 11', 'iPhone XR', 'iPhone XS Max', 'iPhone XS', 'iPhone X', 'iPhone 8 Plus', 'iPhone 8', 'iPhone 7 Plus', 'iPhone 7', 'iPhone SE (3rd gen)', 'iPhone SE (2nd gen)', 'Other iPhone'],
+      'Samsung Galaxy': ['Galaxy S25 Ultra', 'Galaxy S25+', 'Galaxy S25', 'Galaxy S24 Ultra', 'Galaxy S24+', 'Galaxy S24', 'Galaxy S23 Ultra', 'Galaxy S23+', 'Galaxy S23', 'Galaxy S23 FE', 'Galaxy S22 Ultra', 'Galaxy S22+', 'Galaxy S22', 'Galaxy S21 Ultra', 'Galaxy S21+', 'Galaxy S21', 'Galaxy S21 FE', 'Galaxy S20 Ultra', 'Galaxy S20+', 'Galaxy S20', 'Galaxy S20 FE', 'Galaxy Note 20 Ultra', 'Galaxy Note 20', 'Other Samsung'],
+      'Google Pixel': ['Pixel 9 Pro XL', 'Pixel 9 Pro', 'Pixel 9', 'Pixel 8a', 'Pixel 8 Pro', 'Pixel 8', 'Pixel 7a', 'Pixel 7 Pro', 'Pixel 7', 'Pixel 6a', 'Pixel 6 Pro', 'Pixel 6', 'Pixel 5a', 'Pixel 5', 'Pixel 4a', 'Pixel 4 XL', 'Pixel 4', 'Other Pixel'],
+      'Other Device': ['Other Phone Model']
+    }
   },
   {
     id: 'tablet',
     name: 'Tablet',
     icon: Tablet,
     question: 'What kind of tablet is it?',
-    brands: ['iPad', 'Samsung Galaxy Tab', 'Microsoft Surface', 'Other Device']
+    brands: {
+      'iPad': ['iPad Pro 12.9"', 'iPad Pro 11"', 'iPad Air', 'iPad (10th gen)', 'iPad (9th gen)', 'iPad mini', 'Other iPad'],
+      'Samsung Galaxy Tab': ['Galaxy Tab S9 Ultra', 'Galaxy Tab S9+', 'Galaxy Tab S9', 'Galaxy Tab S8 Ultra', 'Galaxy Tab S8+', 'Galaxy Tab S8', 'Galaxy Tab A8', 'Other Samsung Tab'],
+      'Microsoft Surface': ['Surface Pro 9', 'Surface Pro 8', 'Surface Go 3', 'Surface Laptop Studio', 'Other Surface'],
+      'Other Device': ['Other Tablet Model']
+    }
   },
   {
     id: 'computer',
     name: 'Computer',
     icon: Laptop,
     question: 'What kind of computer is it?',
-    brands: ['MacBook', 'Dell', 'HP', 'Lenovo', 'ASUS', 'Other Device']
+    brands: {
+      'MacBook': ['MacBook Pro 16"', 'MacBook Pro 14"', 'MacBook Pro 13"', 'MacBook Air 15"', 'MacBook Air 13"', 'Other MacBook'],
+      'Dell': ['XPS 13', 'XPS 15', 'XPS 17', 'Inspiron 15', 'Inspiron 14', 'Latitude', 'Other Dell'],
+      'HP': ['Spectre x360', 'Envy 13', 'Envy 15', 'Pavilion 15', 'EliteBook', 'Other HP'],
+      'Lenovo': ['ThinkPad X1', 'ThinkPad T14', 'ThinkPad E15', 'IdeaPad 3', 'Yoga 7i', 'Other Lenovo'],
+      'ASUS': ['ZenBook 14', 'ZenBook 13', 'VivoBook 15', 'ROG Zephyrus', 'TUF Gaming', 'Other ASUS'],
+      'Other Device': ['Other Computer Model']
+    }
   },
   {
     id: 'game-console',
     name: 'Game Console',
     icon: Gamepad2,
     question: 'What kind of game console is it?',
-    brands: ['PlayStation', 'Xbox', 'Nintendo Switch', 'Other Device']
+    brands: {
+      'PlayStation': ['PlayStation 5', 'PlayStation 5 Digital', 'PlayStation 4 Pro', 'PlayStation 4', 'PlayStation 3', 'Other PlayStation'],
+      'Xbox': ['Xbox Series X', 'Xbox Series S', 'Xbox One X', 'Xbox One S', 'Xbox One', 'Xbox 360', 'Other Xbox'],
+      'Nintendo Switch': ['Nintendo Switch OLED', 'Nintendo Switch', 'Nintendo Switch Lite', 'Other Nintendo'],
+      'Other Device': ['Other Console Model']
+    }
   },
   {
     id: 'something-else',
     name: 'Something else',
     icon: Settings,
     question: 'What device do you need help with?',
-    brands: ['Other Device']
+    brands: {
+      'Other Device': ['Other Device Model']
+    }
   }
 ];
 
