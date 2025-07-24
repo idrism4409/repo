@@ -195,12 +195,12 @@ export default function Booking() {
                     <label className="block text-sm font-medium text-gray-700 mb-2">
                       Brand
                     </label>
-                    <Select value={selectedBrand} onValueChange={setSelectedBrand}>
+                    <Select value={selectedBrand} onValueChange={handleBrandChange}>
                       <SelectTrigger className="w-full h-12 border-2 border-gray-300">
                         <SelectValue placeholder="Select a brand" />
                       </SelectTrigger>
                       <SelectContent>
-                        {selectedDeviceType.brands.map((brand) => (
+                        {Object.keys(selectedDeviceType.brands).map((brand) => (
                           <SelectItem key={brand} value={brand}>
                             {brand}
                           </SelectItem>
@@ -208,6 +208,26 @@ export default function Booking() {
                       </SelectContent>
                     </Select>
                   </div>
+
+                  {selectedBrand && (
+                    <div>
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
+                        Model
+                      </label>
+                      <Select value={selectedModel} onValueChange={setSelectedModel}>
+                        <SelectTrigger className="w-full h-12 border-2 border-gray-300">
+                          <SelectValue placeholder="Select a model" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          {availableModels.map((model) => (
+                            <SelectItem key={model} value={model}>
+                              {model}
+                            </SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </div>
+                  )}
 
                   <div className="text-sm text-gray-600">
                     Is this device covered by a protection plan?{' '}
