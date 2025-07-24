@@ -768,7 +768,11 @@ export default function Booking() {
                   </Button>
 
                   <Button
-                    onClick={() => window.location.href = 'https://forms.gle/your-google-forms-link'}
+                    onClick={() => {
+                      const finalSelection = selectionPath[selectionPath.length - 1];
+                      const formUrl = deviceFormLinks[finalSelection] || deviceFormLinks['default'];
+                      window.location.href = formUrl;
+                    }}
                     disabled={!canContinue}
                     className="bg-blue-600 hover:bg-blue-700 text-white px-8"
                   >
