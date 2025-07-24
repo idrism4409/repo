@@ -20,27 +20,37 @@ const deviceTypes = [
   {
     id: 'phone',
     name: 'Phone',
-    icon: Smartphone
+    icon: Smartphone,
+    question: 'What kind of phone is it?',
+    brands: ['iPhone', 'Samsung Galaxy', 'Google Pixel', 'Other Device']
   },
   {
     id: 'tablet',
     name: 'Tablet',
-    icon: Tablet
+    icon: Tablet,
+    question: 'What kind of tablet is it?',
+    brands: ['iPad', 'Samsung Galaxy Tab', 'Microsoft Surface', 'Other Device']
   },
   {
     id: 'computer',
     name: 'Computer',
-    icon: Laptop
+    icon: Laptop,
+    question: 'What kind of computer is it?',
+    brands: ['MacBook', 'Dell', 'HP', 'Lenovo', 'ASUS', 'Other Device']
   },
   {
     id: 'game-console',
     name: 'Game Console',
-    icon: Gamepad2
+    icon: Gamepad2,
+    question: 'What kind of game console is it?',
+    brands: ['PlayStation', 'Xbox', 'Nintendo Switch', 'Other Device']
   },
   {
     id: 'something-else',
     name: 'Something else',
-    icon: Settings
+    icon: Settings,
+    question: 'What device do you need help with?',
+    brands: ['Other Device']
   }
 ];
 
