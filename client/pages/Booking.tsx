@@ -167,7 +167,41 @@ const repairBenefits = [
 ];
 
 export default function Booking() {
-  const [selectedDevice, setSelectedDevice] = useState<string | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [selectedBrand, setSelectedBrand] = useState<string | null>(null);
+  const [selectedModel, setSelectedModel] = useState<string | null>(null);
+  const [step, setStep] = useState<'category' | 'brand' | 'model'>('category');
+
+  const selectedCategoryData = deviceTypes.find(d => d.id === selectedCategory);
+  const selectedBrandData = selectedCategoryData?.brands.find(b => b.id === selectedBrand);
+
+  const handleCategorySelect = (categoryId: string) => {
+    setSelectedCategory(categoryId);
+    setSelectedBrand(null);
+    setSelectedModel(null);
+    setStep('brand');
+  };
+
+  const handleBrandSelect = (brandId: string) => {
+    setSelectedBrand(brandId);
+    setSelectedModel(null);
+    setStep('model');
+  };
+
+  const handleModelSelect = (model: string) => {
+    setSelectedModel(model);
+  };
+
+  const handleBack = () => {
+    if (step === 'model') {
+      setStep('brand');
+      setSelectedModel(null);
+    } else if (step === 'brand') {
+      setStep('category');
+      setSelectedBrand(null);
+      setSelectedCategory(null);
+    }
+  };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-50">
