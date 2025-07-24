@@ -83,26 +83,37 @@ const deviceTypes = [
 export default function Booking() {
   const [selectedDevice, setSelectedDevice] = useState<string | null>(null);
   const [selectedBrand, setSelectedBrand] = useState<string>('');
+  const [selectedModel, setSelectedModel] = useState<string>('');
   const [step, setStep] = useState<'device' | 'brand'>('device');
 
   const selectedDeviceType = deviceTypes.find(d => d.id === selectedDevice);
+  const availableModels = selectedDeviceType && selectedBrand ? selectedDeviceType.brands[selectedBrand as keyof typeof selectedDeviceType.brands] || [] : [];
 
   const handleDeviceSelect = (deviceId: string) => {
     setSelectedDevice(deviceId);
     setSelectedBrand('');
+    setSelectedModel('');
     setStep('brand');
+  };
+
+  const handleBrandChange = (brand: string) => {
+    setSelectedBrand(brand);
+    setSelectedModel('');
   };
 
   const handleBack = () => {
     setStep('device');
     setSelectedDevice(null);
     setSelectedBrand('');
+    setSelectedModel('');
   };
 
   const handleContinue = () => {
     // Handle continue logic
-    console.log('Continue with:', selectedDevice, selectedBrand);
+    console.log('Continue with:', selectedDevice, selectedBrand, selectedModel);
   };
+
+  const canContinue = selectedBrand && selectedModel;
 
   return (
     <div className="min-h-screen bg-gray-50">
