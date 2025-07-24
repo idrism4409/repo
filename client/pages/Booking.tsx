@@ -628,11 +628,11 @@ export default function Booking() {
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between mt-12">
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 mt-8 sm:mt-12">
                   <Button
                     variant="ghost"
                     onClick={handleBack}
-                    className="flex items-center"
+                    className="flex items-center justify-center"
                   >
                     <ArrowLeft className="h-4 w-4 mr-2" />
                     Back
