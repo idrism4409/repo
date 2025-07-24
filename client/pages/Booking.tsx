@@ -550,19 +550,19 @@ export default function Booking() {
                   {/* Show all dropdowns in the hierarchy */}
                   {(() => {
                     const dropdowns = [];
-                    const labels = ['Brand', 'Series', 'Model', 'Variant'];
 
                     // Start from brand level (level 1) since category is already selected
                     for (let level = 1; level <= 4; level++) {
                       const options = getOptionsForLevel(level);
                       const isDisabled = level > selectionPath.length;
                       const currentValue = level <= selectionPath.length ? selectionPath[level] : '';
+                      const label = getLabelForLevel(level);
 
                       if (options.length > 0) {
                         dropdowns.push(
                           <div key={level}>
                             <label className="block text-sm font-medium text-gray-700 mb-2">
-                              {labels[level - 1]}
+                              {label}
                             </label>
                             <Select
                               value={currentValue}
@@ -570,7 +570,7 @@ export default function Booking() {
                               disabled={isDisabled}
                             >
                               <SelectTrigger className={`w-full h-12 border-2 ${isDisabled ? 'border-gray-200 bg-gray-50' : 'border-gray-300'}`}>
-                                <SelectValue placeholder={`Select a ${labels[level - 1].toLowerCase()}`} />
+                                <SelectValue placeholder={`Select a ${label.toLowerCase()}`} />
                               </SelectTrigger>
                               <SelectContent>
                                 {options.map((option) => (
