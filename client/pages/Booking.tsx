@@ -958,10 +958,6 @@ export default function Booking() {
               <div className="space-y-3">
                 <div className="flex items-center">
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">1-year limited warranty</span>
-                </div>
-                <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
                   <span className="text-gray-700">Fast turnaround</span>
                 </div>
                 <div className="flex items-center">
