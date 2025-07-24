@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import {
   Smartphone,
@@ -10,13 +9,9 @@ import {
   Gamepad2,
   Clock,
   MapPin,
-  Phone,
+  MessageCircle,
   CheckCircle,
-  Wrench,
-  Watch,
-  Monitor,
-  ChevronRight,
-  ArrowLeft
+  Settings
 } from 'lucide-react';
 
 const deviceTypes = [
