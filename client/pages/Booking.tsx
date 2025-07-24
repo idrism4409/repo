@@ -287,7 +287,12 @@ export default function Booking() {
                     {selectedDeviceType ? selectedDeviceType.name : 'Other Device'}
                   </p>
                   {step === 'brand' && selectedBrand && (
-                    <p className="text-xs text-gray-500 mt-1">{selectedBrand}</p>
+                    <>
+                      <p className="text-xs text-gray-500 mt-1">{selectedBrand}</p>
+                      {selectedModel && (
+                        <p className="text-xs text-gray-500">{selectedModel}</p>
+                      )}
+                    </>
                   )}
                   {step === 'brand' && (
                     <button className="text-xs text-blue-600 underline mt-1">
