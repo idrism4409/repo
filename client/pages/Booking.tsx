@@ -42,13 +42,7 @@ const deviceTypes = [
   }
 ];
 
-const repairBenefits = [
-  '90-day warranty on all repairs',
-  'Same-day service available',
-  'Free diagnostics',
-  'Certified technicians',
-  'Genuine parts guarantee'
-];
+
 
 export default function Booking() {
   const [selectedDevice, setSelectedDevice] = useState<string | null>(null);
