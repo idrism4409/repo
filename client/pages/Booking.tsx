@@ -291,7 +291,8 @@ const deviceHierarchy = {
               'hp-omen': { name: 'HP (OMEN)', final: true },
               'asus-rog': { name: 'ASUS (ROG)', final: true },
               'acer': { name: 'Acer', final: true },
-              'custom': { name: 'Custom', final: true }
+              'custom': { name: 'Custom', final: true },
+              'other-desktop': { name: 'Other', final: true }
             }
           }
         }
