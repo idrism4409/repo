@@ -751,9 +751,9 @@ export default function Booking() {
       {/* Header with logo */}
       <header className="bg-white border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
-          <div className="text-lg sm:text-xl font-bold text-gray-900">
+          <div className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900">
             Downtown Mobile
-            <div className="text-xs text-gray-500 font-normal">Repairs for less.</div>
+            <div className="text-xs sm:text-sm lg:text-base text-gray-500 font-normal">Repairs for less.</div>
           </div>
         </div>
       </header>
@@ -765,10 +765,10 @@ export default function Booking() {
             {selectionPath.length === 0 ? (
               <>
                 <div className="mb-8 sm:mb-12">
-                  <h1 className="text-2xl sm:text-3xl lg:text-4xl font-normal text-gray-900 mb-4">
+                  <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-normal text-gray-900 mb-4">
                     {getQuestion()}
                   </h1>
-                  <p className="text-gray-600">
+                  <p className="text-sm sm:text-base lg:text-lg text-gray-600">
                     Get a free consultation and fast repair.
                   </p>
                 </div>
@@ -807,7 +807,7 @@ export default function Booking() {
                               className="h-20 w-20 sm:h-24 sm:w-24 object-cover rounded-lg shadow-sm"
                             />
                           </div>
-                          <h3 className="text-sm sm:text-base font-medium text-gray-900">{device.name}</h3>
+                          <h3 className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">{device.name}</h3>
                         </div>
                       </Card>
                     );
@@ -826,7 +826,7 @@ export default function Booking() {
                           className="h-20 w-20 sm:h-24 sm:w-24 object-cover rounded-lg shadow-sm"
                         />
                       </div>
-                      <h3 className="text-sm sm:text-base font-medium text-gray-900">Something else</h3>
+                      <h3 className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Something else</h3>
                     </div>
                   </Card>
                 </div>
@@ -834,10 +834,10 @@ export default function Booking() {
             ) : (
               <>
                 <div className="mb-8 sm:mb-12">
-                  <h1 className="text-2xl sm:text-3xl lg:text-4xl font-normal text-gray-900 mb-4">
+                  <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-normal text-gray-900 mb-4">
                     {getQuestion()}
                   </h1>
-                  <p className="text-gray-600">
+                  <p className="text-sm sm:text-base lg:text-lg text-gray-600">
                     You're in good hands—we do 50,000 repairs every month.
                   </p>
                 </div>
@@ -857,7 +857,7 @@ export default function Booking() {
                       if (options.length > 0) {
                         dropdowns.push(
                           <div key={level}>
-                            <label className="block text-sm font-medium text-gray-700 mb-2">
+                            <label className="block text-sm sm:text-base lg:text-lg font-medium text-gray-700 mb-2">
                               {label}
                             </label>
                             <Select
@@ -884,7 +884,7 @@ export default function Booking() {
                     return dropdowns;
                   })()}
 
-                  <div className="text-sm text-gray-600">
+                  <div className="text-sm sm:text-base lg:text-lg text-gray-600">
                     Have questions?{' '}
                     <button className="text-blue-600 underline">
                       Contact us.
@@ -898,8 +898,8 @@ export default function Booking() {
                     onClick={handleBack}
                     className="flex items-center justify-center"
                   >
-                    <ArrowLeft className="h-4 w-4 mr-2" />
-                    Back
+                    <ArrowLeft className="h-4 w-4 sm:h-5 sm:w-5 mr-2" />
+                    <span className="text-sm sm:text-base lg:text-lg">Back</span>
                   </Button>
 
                   <Button
@@ -909,7 +909,7 @@ export default function Booking() {
                       window.location.href = formUrl;
                     }}
                     disabled={!canContinue}
-                    className="bg-blue-600 hover:bg-blue-700 text-white px-8"
+                    className="bg-blue-600 hover:bg-blue-700 text-white px-8 text-sm sm:text-base lg:text-lg"
                   >
                     Continue
                   </Button>
@@ -922,14 +922,14 @@ export default function Booking() {
           <div className="w-full lg:w-80 space-y-6 lg:space-y-8">
             {/* Summary */}
             <div>
-              <h2 className="text-xl font-medium text-gray-900 mb-6">Summary</h2>
+              <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-900 mb-6">Summary</h2>
 
               <div className="mb-6">
                 <div>
-                  <h3 className="font-medium text-gray-900">Device repair</h3>
-                  <p className="text-sm text-gray-600">{getSelectedDeviceName()}</p>
+                  <h3 className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Device repair</h3>
+                  <p className="text-xs sm:text-sm lg:text-base text-gray-600">{getSelectedDeviceName()}</p>
                   {selectionPath.length > 0 && (
-                    <button className="text-xs text-blue-600 underline mt-1">
+                    <button className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1">
                       Change
                     </button>
                   )}
@@ -939,23 +939,23 @@ export default function Booking() {
 
             {/* Visit details */}
             <div>
-              <h2 className="text-xl font-medium text-gray-900 mb-6">Visit details</h2>
+              <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-900 mb-6">Visit details</h2>
 
               <div className="space-y-4">
                 <div className="flex items-start text-gray-600">
                   <MapPin className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-gray-900">Downtown Mobile</div>
-                    <div className="text-sm">520 East Main Street, STE B</div>
-                    <div className="text-sm">Turlock, California 95380</div>
-                    <button className="text-sm text-blue-600 underline mt-1">Get directions</button>
+                    <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Downtown Mobile</div>
+                    <div className="text-xs sm:text-sm lg:text-base">520 East Main Street, STE B</div>
+                    <div className="text-xs sm:text-sm lg:text-base">Turlock, California 95380</div>
+                    <button className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1">Get directions</button>
                   </div>
                 </div>
                 <div className="flex items-start text-gray-600">
                   <Clock className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-gray-900 mb-2">Business Hours</div>
-                    <div className="text-sm space-y-1">
+                    <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900 mb-2">Business Hours</div>
+                    <div className="text-xs sm:text-sm lg:text-base space-y-1">
                       <div className="flex justify-between">
                         <span>Monday</span>
                         <span>10:15 AM - 5:00 PM</span>
@@ -990,8 +990,8 @@ export default function Booking() {
                 <div className="flex items-start text-gray-600">
                   <MessageCircle className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-gray-900">Contact Us</div>
-                    <div className="text-sm space-y-1">
+                    <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Contact Us</div>
+                    <div className="text-xs sm:text-sm lg:text-base space-y-1">
                       <div>(209) 585-1104</div>
                       <div>mobiledowntown@gmail.com</div>
                     </div>
@@ -1002,20 +1002,20 @@ export default function Booking() {
 
             {/* About our repairs */}
             <div>
-              <h2 className="text-xl font-medium text-gray-900 mb-6">About our repairs</h2>
+              <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-900 mb-6">About our repairs</h2>
 
               <div className="space-y-3">
                 <div className="flex items-center">
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Fast turnaround</span>
+                  <span className="text-sm sm:text-base lg:text-lg text-gray-700">Fast turnaround</span>
                 </div>
                 <div className="flex items-center">
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Free diagnostics</span>
+                  <span className="text-sm sm:text-base lg:text-lg text-gray-700">Free diagnostics</span>
                 </div>
                 <div className="flex items-center">
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Low price guarantee</span>
+                  <span className="text-sm sm:text-base lg:text-lg text-gray-700">Low price guarantee</span>
                 </div>
               </div>
             </div>
