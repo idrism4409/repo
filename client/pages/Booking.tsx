@@ -886,12 +886,15 @@ export default function Booking() {
 
                   <div className="text-sm sm:text-base lg:text-lg text-gray-600">
                     Have questions?{' '}
-                    <a
-                      href="tel:(209) 585-1104"
-                      className="text-blue-600 underline hover:text-blue-800 transition-colors"
+                    <button
+                      onClick={() => {
+                        const contactSection = document.getElementById('contact-section');
+                        contactSection?.scrollIntoView({ behavior: 'smooth' });
+                      }}
+                      className="text-blue-600 underline hover:text-blue-800 transition-colors bg-transparent border-none cursor-pointer"
                     >
                       Contact us.
-                    </a>
+                    </button>
                   </div>
                 </div>
 
@@ -1003,7 +1006,7 @@ export default function Booking() {
                     </div>
                   </div>
                 </div>
-                <div className="flex items-start text-gray-600">
+                <div id="contact-section" className="flex items-start text-gray-600">
                   <MessageCircle className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
                   <div>
                     <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Contact Us</div>
