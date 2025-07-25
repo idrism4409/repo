@@ -842,7 +842,7 @@ export default function Booking() {
                   </p>
                 </div>
 
-                <div className="space-y-4">
+                <div className="space-y-8">
                   {/* Show all dropdowns in the hierarchy */}
                   {(() => {
                     const dropdowns = [];
