@@ -783,7 +783,7 @@ export default function Booking() {
                         case 'tablets':
                           return 'https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-blue-wifi?wid=5120&hei=2880&fmt=webp&qlt=90&.v=aHYyeWZ6TVBzTWw5WlZ2bFJCZno2dUprQ2lFRFY2NHBMdklFNCtsRUpxdHo1QU1NN1Joc1lXTnJyWnJEa0pOUEV3R3N1dkR3VXNqQzh1ekVsNVFSZS91a3lsQ09CVWVjVitjcnlkd0krSUllVXBOU3ZhZ1lLbGEvNlBDdU16aXk&traceId=1';
                         case 'computers':
-                          return 'https://images.pexels.com/photos/29283981/pexels-photo-29283981.jpeg';
+                          return 'https://i5.walmartimages.com/seo/HP-27-Full-HD-Touch-Screen-All-in-One-with-Adjustable-Height-Intel-Core-Ultra-7-16GB-Memory-1TB-SSD-Shell-White_f805f0d8-bf0a-4bad-a3fd-22a616f8cf7a.15b576713714e43bb5f7bced2d768d45.webp?odnHeight=640&odnWidth=640&odnBg=FFFFFF';
                         case 'smartwatches':
                           return 'https://images.pexels.com/photos/12564670/pexels-photo-12564670.jpeg';
                         case 'game-consoles':
