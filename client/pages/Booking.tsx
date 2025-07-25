@@ -517,6 +517,7 @@ const deviceFormLinks: Record<string, string> = {
   // Smartwatches
   'apple-watch': 'https://example.com/services/apple-watch',
   'galaxy-watch': 'https://example.com/services/galaxy-watch',
+  'other-smartwatch': 'https://example.com/forms/other-smartwatch',
 
   // PlayStation Consoles
   'playstation-5': 'https://example.com/services/playstation-5',
