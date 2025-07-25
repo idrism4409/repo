@@ -785,7 +785,7 @@ export default function Booking() {
                         case 'computers':
                           return 'https://i5.walmartimages.com/seo/HP-27-Full-HD-Touch-Screen-All-in-One-with-Adjustable-Height-Intel-Core-Ultra-7-16GB-Memory-1TB-SSD-Shell-White_f805f0d8-bf0a-4bad-a3fd-22a616f8cf7a.15b576713714e43bb5f7bced2d768d45.webp?odnHeight=640&odnWidth=640&odnBg=FFFFFF';
                         case 'smartwatches':
-                          return 'https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MC7L4ref_FV99_VW_34FR+watch-case-46-titanium-gold-cell-s10_VW_34FR+watch-face-46-titanium-gold-s10_VW_34FR?wid=5120&hei=3280&bgc=fafafa&trim=1&fmt=p-jpg&qlt=80&.v=UHZIekNRQkg1TjQ5YUwrNjJiQTBBRW5TeWJ6QW43NUFnQ2V4cmRFc1VnYkdzNmhoZy9wdXZ1eGxsMlpWR085YjZhM1lKSU1XSjRzVll6MyttdlhpVVNndmdtajNLc0tYa29tMjdSbHJFVEpRQ1BINzRIOVNwOEhydmVpRU1xK21ZTCtFQ3ZDbWFBaVFrOCtmTVVTcjVZdEVNK3JsSC9MaE5wcUpUMFpEek9yTlY1VVpZdTJWU1VmK0FXKzlpeFZuTUFmS01ENEh4NEQwRjBrU05JY28wRXE2YUZab3hrZ0daTWt6WW5rZDNVRithakZ1L1d4WC9tL0hOc1g4SFhobg';
+                          return 'https://target.scene7.com/is/image/Target/GUEST_fcb553f3-24d8-4e3b-9c21-a30c03c681a7?wid=800&hei=800&qlt=80&fmt=pjpeg';
                         case 'game-consoles':
                           return 'https://images.pexels.com/photos/14642112/pexels-photo-14642112.jpeg';
                         default:
