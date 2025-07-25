@@ -348,7 +348,8 @@ const deviceHierarchy = {
           'switch-lite': { name: 'Switch Lite', final: true },
           'switch-2': { name: 'Switch 2', final: true }
         }
-      }
+      },
+      'other-console': { name: 'Other', final: true }
     }
   },
   'something-else': {
