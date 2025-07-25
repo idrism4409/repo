@@ -787,7 +787,7 @@ export default function Booking() {
                         case 'smartwatches':
                           return 'https://target.scene7.com/is/image/Target/GUEST_fcb553f3-24d8-4e3b-9c21-a30c03c681a7?wid=800&hei=800&qlt=80&fmt=pjpeg';
                         case 'game-consoles':
-                          return 'https://target.scene7.com/is/image/Target/GUEST_429da8a6-5726-438c-92ed-3b4c95b00251?wid=800&hei=800&qlt=80&fmt=pjpeg';
+                          return 'https://i.guim.co.uk/img/media/f58aa676496e9eaba611000477f28d0232fd91eb/0_165_3378_2027/master/3378.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=c48d69de6062bdf393f5af91dfb76225';
                         default:
                           return 'https://images.pexels.com/photos/25626519/pexels-photo-25626519.jpeg';
                       }
