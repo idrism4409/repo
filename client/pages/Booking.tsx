@@ -781,7 +781,7 @@ export default function Booking() {
                         case 'smartphones':
                           return 'https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-ultramarine?wid=5120&hei=2880&fmt=webp&qlt=90&.v=UXp1U3VDY3IyR1hNdHZwdFdOLzg1V0tFK1lhSCtYSGRqMUdhR284NTN4L28rSU1jVGx4VGxCNEFSdVNXdG1RdzJrQmVLSXFrTCsvY1VvVmRlZkVnMzJKTG1lVWJJT2RXQWE0Mm9rU1V0V0NOVEI2WUFiV1p0R3VzVkZnZjd6c0c0RzhwM3RLeUk1S0YzTkJVVmF2Ly9R&traceId=1';
                         case 'tablets':
-                          return 'https://images.pexels.com/photos/5946167/pexels-photo-5946167.jpeg';
+                          return 'https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-blue-wifi?wid=5120&hei=2880&fmt=webp&qlt=90&.v=aHYyeWZ6TVBzTWw5WlZ2bFJCZno2dUprQ2lFRFY2NHBMdklFNCtsRUpxdHo1QU1NN1Joc1lXTnJyWnJEa0pOUEV3R3N1dkR3VXNqQzh1ekVsNVFSZS91a3lsQ09CVWVjVitjcnlkd0krSUllVXBOU3ZhZ1lLbGEvNlBDdU16aXk&traceId=1';
                         case 'computers':
                           return 'https://images.pexels.com/photos/29283981/pexels-photo-29283981.jpeg';
                         case 'smartwatches':
