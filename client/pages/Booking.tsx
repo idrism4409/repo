@@ -886,9 +886,12 @@ export default function Booking() {
 
                   <div className="text-sm sm:text-base lg:text-lg text-gray-600">
                     Have questions?{' '}
-                    <button className="text-blue-600 underline">
+                    <a
+                      href="tel:(209) 585-1104"
+                      className="text-blue-600 underline hover:text-blue-800 transition-colors"
+                    >
                       Contact us.
-                    </button>
+                    </a>
                   </div>
                 </div>
 
@@ -929,7 +932,13 @@ export default function Booking() {
                   <h3 className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Device repair</h3>
                   <p className="text-xs sm:text-sm lg:text-base text-gray-600">{getSelectedDeviceName()}</p>
                   {selectionPath.length > 0 && (
-                    <button className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1">
+                    <button
+                      onClick={() => {
+                        setSelectionPath([]);
+                        setCurrentSelections({});
+                      }}
+                      className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1 hover:text-blue-800 transition-colors"
+                    >
                       Change
                     </button>
                   )}
@@ -948,7 +957,14 @@ export default function Booking() {
                     <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Downtown Mobile</div>
                     <div className="text-xs sm:text-sm lg:text-base">520 East Main Street, STE B</div>
                     <div className="text-xs sm:text-sm lg:text-base">Turlock, California 95380</div>
-                    <button className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1">Get directions</button>
+                    <a
+                      href="https://maps.google.com/?q=520+East+Main+Street,+STE+B,+Turlock,+California+95380"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1 hover:text-blue-800 transition-colors"
+                    >
+                      Get directions
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start text-gray-600">
@@ -992,8 +1008,18 @@ export default function Booking() {
                   <div>
                     <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Contact Us</div>
                     <div className="text-xs sm:text-sm lg:text-base space-y-1">
-                      <div>(209) 585-1104</div>
-                      <div>mobiledowntown@gmail.com</div>
+                      <a
+                        href="tel:(209) 585-1104"
+                        className="block text-blue-600 hover:text-blue-800 underline transition-colors"
+                      >
+                        (209) 585-1104
+                      </a>
+                      <a
+                        href="mailto:mobiledowntown@gmail.com"
+                        className="block text-blue-600 hover:text-blue-800 underline transition-colors"
+                      >
+                        mobiledowntown@gmail.com
+                      </a>
                     </div>
                   </div>
                 </div>
