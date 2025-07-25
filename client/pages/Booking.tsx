@@ -500,6 +500,7 @@ const deviceFormLinks: Record<string, string> = {
   'microsoft': 'https://example.com/services/microsoft-laptop',
   'msi': 'https://example.com/services/msi-laptop',
   'razer': 'https://example.com/services/razer-laptop',
+  'other-laptop': 'https://example.com/forms/other-laptop',
 
   // Apple Desktops
   'imac': 'https://example.com/services/imac',
@@ -511,6 +512,7 @@ const deviceFormLinks: Record<string, string> = {
   'hp-omen': 'https://example.com/services/hp-omen',
   'asus-rog': 'https://example.com/services/asus-rog',
   'custom': 'https://example.com/services/custom-pc',
+  'other-desktop': 'https://example.com/forms/other-desktop',
 
   // Smartwatches
   'apple-watch': 'https://example.com/services/apple-watch',
