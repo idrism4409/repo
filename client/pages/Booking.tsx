@@ -469,6 +469,7 @@ const deviceFormLinks: Record<string, string> = {
   // Other Phone Brands
   'google-pixel': 'https://example.com/services/google-pixel',
   'motorola': 'https://example.com/services/motorola',
+  'other-phone': 'https://example.com/forms/other-phone',
 
   // Apple Tablets
   'ipad': 'https://example.com/services/ipad',
