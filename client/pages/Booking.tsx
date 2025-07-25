@@ -534,6 +534,7 @@ const deviceFormLinks: Record<string, string> = {
   'switch': 'https://example.com/services/nintendo-switch',
   'switch-lite': 'https://example.com/services/nintendo-switch-lite',
   'switch-2': 'https://example.com/services/nintendo-switch-2',
+  'other-console': 'https://example.com/forms/other-console',
 
   // Something Else
   'something-else': 'https://example.com/forms/something-else',
