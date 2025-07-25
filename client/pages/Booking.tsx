@@ -815,7 +815,7 @@ export default function Booking() {
 
                   {/* Something else card */}
                   <Card
-                    className="p-4 sm:p-6 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
+                    className="p-3 sm:p-4 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
                     onClick={() => handleSelection('something-else')}
                   >
                     <div className="flex flex-col items-center text-center">
@@ -823,7 +823,7 @@ export default function Booking() {
                         <img
                           src="https://images.pexels.com/photos/25626519/pexels-photo-25626519.jpeg"
                           alt="Something else"
-                          className="h-10 w-10 sm:h-12 sm:w-12 object-cover rounded-lg shadow-sm"
+                          className="h-16 w-16 sm:h-20 sm:w-20 object-cover rounded-lg shadow-sm"
                         />
                       </div>
                       <h3 className="text-sm sm:text-base font-medium text-gray-900">Something else</h3>
