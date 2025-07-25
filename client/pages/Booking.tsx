@@ -237,7 +237,8 @@ const deviceHierarchy = {
           'ipad-air': { name: 'iPad Air', final: true }
         }
       },
-      'samsung': { name: 'Samsung', final: true }
+      'samsung': { name: 'Samsung', final: true },
+      'other-tablet': { name: 'Other', final: true }
     }
   },
   'computers': {
