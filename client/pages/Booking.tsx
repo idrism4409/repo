@@ -267,7 +267,8 @@ const deviceHierarchy = {
               'acer': { name: 'Acer', final: true },
               'microsoft': { name: 'Microsoft', final: true },
               'msi': { name: 'MSI', final: true },
-              'razer': { name: 'Razer', final: true }
+              'razer': { name: 'Razer', final: true },
+              'other-laptop': { name: 'Other', final: true }
             }
           }
         }
