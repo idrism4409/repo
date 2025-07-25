@@ -796,7 +796,7 @@ export default function Booking() {
                     return (
                       <Card
                         key={device.id}
-                        className="p-4 sm:p-6 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
+                        className="p-3 sm:p-4 cursor-pointer transition-all border-2 border-gray-200 hover:border-gray-300"
                         onClick={() => handleSelection(device.id)}
                       >
                         <div className="flex flex-col items-center text-center">
@@ -804,7 +804,7 @@ export default function Booking() {
                             <img
                               src={getDeviceImage(device.id)}
                               alt={device.name}
-                              className="h-10 w-10 sm:h-12 sm:w-12 object-cover rounded-lg shadow-sm"
+                              className="h-16 w-16 sm:h-20 sm:w-20 object-cover rounded-lg shadow-sm"
                             />
                           </div>
                           <h3 className="text-sm sm:text-base font-medium text-gray-900">{device.name}</h3>
