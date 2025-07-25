@@ -912,13 +912,7 @@ export default function Booking() {
             <div>
               <h2 className="text-xl font-medium text-gray-900 mb-6">Summary</h2>
 
-              <div className="flex items-start mb-6">
-                <div className="w-16 h-16 bg-gray-100 rounded-lg mr-4 flex items-center justify-center">
-                  {(() => {
-                    const Icon = getDeviceIcon();
-                    return <Icon className="h-8 w-8 text-gray-600" />;
-                  })()}
-                </div>
+              <div className="mb-6">
                 <div>
                   <h3 className="font-medium text-gray-900">Device repair</h3>
                   <p className="text-sm text-gray-600">{getSelectedDeviceName()}</p>
