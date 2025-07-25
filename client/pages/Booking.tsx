@@ -838,7 +838,7 @@ export default function Booking() {
                     {getQuestion()}
                   </h1>
                   <p className="text-sm sm:text-base lg:text-lg text-gray-600">
-                    You're in good hands—we've been in the repair business for over 10 years.
+                    You're in good hands — our team has been delivering reliable repairs for over 10 years.
                   </p>
                 </div>
 
