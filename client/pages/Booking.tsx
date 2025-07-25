@@ -779,7 +779,7 @@ export default function Booking() {
                     const getDeviceImage = (deviceId: string) => {
                       switch(deviceId) {
                         case 'smartphones':
-                          return 'https://images.pexels.com/photos/9403817/pexels-photo-9403817.jpeg';
+                          return 'https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-ultramarine?wid=5120&hei=2880&fmt=webp&qlt=90&.v=UXp1U3VDY3IyR1hNdHZwdFdOLzg1V0tFK1lhSCtYSGRqMUdhR284NTN4L28rSU1jVGx4VGxCNEFSdVNXdG1RdzJrQmVLSXFrTCsvY1VvVmRlZkVnMzJKTG1lVWJJT2RXQWE0Mm9rU1V0V0NOVEI2WUFiV1p0R3VzVkZnZjd6c0c0RzhwM3RLeUk1S0YzTkJVVmF2Ly9R&traceId=1';
                         case 'tablets':
                           return 'https://images.pexels.com/photos/5946167/pexels-photo-5946167.jpeg';
                         case 'computers':
