@@ -315,7 +315,8 @@ const deviceHierarchy = {
         children: {
           'galaxy-watch': { name: 'Galaxy Watch', final: true }
         }
-      }
+      },
+      'other-smartwatch': { name: 'Other', final: true }
     }
   },
   'game-consoles': {
