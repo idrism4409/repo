@@ -219,7 +219,8 @@ const deviceHierarchy = {
         }
       },
       'google-pixel': { name: 'Google Pixel', final: true },
-      'motorola': { name: 'Motorola', final: true }
+      'motorola': { name: 'Motorola', final: true },
+      'other-phone': { name: 'Other', final: true }
     }
   },
   'tablets': {
