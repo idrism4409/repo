@@ -821,7 +821,7 @@ export default function Booking() {
                     <div className="flex flex-col items-center text-center">
                       <div className="mb-2 sm:mb-3">
                         <img
-                          src="https://images.pexels.com/photos/25626519/pexels-photo-25626519.jpeg"
+                          src="https://my.asurion.com/tech-care/31e71ad50b93738b.png"
                           alt="Something else"
                           className="h-20 w-20 sm:h-24 sm:w-24 object-cover rounded-lg shadow-sm"
                         />
