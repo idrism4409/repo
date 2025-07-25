@@ -484,6 +484,7 @@ const deviceFormLinks: Record<string, string> = {
 
   // Samsung Tablets
   'samsung': 'https://example.com/services/samsung-tablet',
+  'other-tablet': 'https://example.com/forms/other-tablet',
 
   // Apple Laptops
   'macbook': 'https://example.com/services/macbook',
