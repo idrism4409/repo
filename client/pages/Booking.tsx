@@ -743,7 +743,7 @@ export default function Booking() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
           <div className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900">
             Downtown Mobile
-            <div className="text-xs sm:text-sm lg:text-base text-gray-500 font-normal">Repairs for less.</div>
+            <div className="text-xs sm:text-sm lg:text-base text-gray-500 font-normal">Tech Repair, Done with Precision.</div>
           </div>
         </div>
       </header>
