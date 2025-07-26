@@ -917,7 +917,7 @@ export default function Booking() {
                     disabled={!canContinue}
                     className="bg-blue-600 hover:bg-blue-700 text-white px-8 text-sm sm:text-base lg:text-lg"
                   >
-                    Continue to repair request
+                    Continue to repair&nbsp;
                   </Button>
                 </div>
               </>
