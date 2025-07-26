@@ -749,9 +749,9 @@ export default function Booking() {
       </header>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-        <div className="flex flex-col lg:flex-row gap-6 lg:gap-12">
+        <div className="max-w-4xl mx-auto">
           {/* Main Content */}
-          <div className="flex-1">
+          <div>
             {selectionPath.length === 0 ? (
               <>
                 <div className="mb-8 sm:mb-12">
@@ -876,15 +876,12 @@ export default function Booking() {
 
                   <div className="text-sm sm:text-base lg:text-lg text-gray-600">
                     Have questions?{' '}
-                    <button
-                      onClick={() => {
-                        const contactSection = document.getElementById('contact-section');
-                        contactSection?.scrollIntoView({ behavior: 'smooth' });
-                      }}
-                      className="text-blue-600 underline hover:text-blue-800 transition-colors bg-transparent border-none cursor-pointer"
+                    <a
+                      href="tel:(209) 585-1104"
+                      className="text-blue-600 underline hover:text-blue-800 transition-colors"
                     >
                       Contact us.
-                    </button>
+                    </a>
                   </div>
                 </div>
 
@@ -912,132 +909,6 @@ export default function Booking() {
                 </div>
               </>
             )}
-          </div>
-
-          {/* Sidebar */}
-          <div className="w-full lg:w-80 space-y-6 lg:space-y-8">
-            {/* Summary */}
-            <div>
-              <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-900 mb-6">Summary</h2>
-
-              <div className="mb-6">
-                <div>
-                  <h3 className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Device repair</h3>
-                  <p className="text-xs sm:text-sm lg:text-base text-gray-600">{getSelectedDeviceName()}</p>
-                  {selectionPath.length > 0 && (
-                    <button
-                      onClick={() => {
-                        setSelectionPath([]);
-                        setCurrentSelections({});
-                      }}
-                      className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1 hover:text-blue-800 transition-colors"
-                    >
-                      Change
-                    </button>
-                  )}
-                </div>
-              </div>
-            </div>
-
-            {/* Visit details */}
-            <div>
-              <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-900 mb-6">Visit details</h2>
-
-              <div className="space-y-4">
-                <div className="flex items-start text-gray-600">
-                  <MapPin className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
-                  <div>
-                    <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Downtown Mobile</div>
-                    <div className="text-xs sm:text-sm lg:text-base">520 East Main Street, STE B</div>
-                    <div className="text-xs sm:text-sm lg:text-base">Turlock, California 95380</div>
-                    <a
-                      href="https://maps.google.com/?q=520+East+Main+Street,+STE+B,+Turlock,+California+95380"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-xs sm:text-sm lg:text-base text-blue-600 underline mt-1 hover:text-blue-800 transition-colors"
-                    >
-                      Get directions
-                    </a>
-                  </div>
-                </div>
-                <div className="flex items-start text-gray-600">
-                  <Clock className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
-                  <div>
-                    <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900 mb-2">Business Hours</div>
-                    <div className="text-xs sm:text-sm lg:text-base space-y-1">
-                      <div className="flex justify-between">
-                        <span>Monday</span>
-                        <span>10:15 AM - 5:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>Tuesday</span>
-                        <span>10:15 AM - 5:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>Wednesday</span>
-                        <span>10:15 AM - 5:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>Thursday</span>
-                        <span>10:15 AM - 5:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>Friday</span>
-                        <span>2:00 PM - 5:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>Saturday</span>
-                        <span>10:15 AM - 5:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>Sunday</span>
-                        <span className="text-red-600">Closed</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div id="contact-section" className="flex items-start text-gray-600">
-                  <MessageCircle className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0" />
-                  <div>
-                    <div className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">Contact Us</div>
-                    <div className="text-xs sm:text-sm lg:text-base space-y-1">
-                      <a
-                        href="tel:(209) 585-1104"
-                        className="block text-blue-600 hover:text-blue-800 underline transition-colors"
-                      >
-                        (209) 585-1104
-                      </a>
-                      <a
-                        href="mailto:mobiledowntown@gmail.com"
-                        className="block text-blue-600 hover:text-blue-800 underline transition-colors"
-                      >
-                        mobiledowntown@gmail.com
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* About our repairs */}
-            <div>
-              <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-900 mb-6">About our repairs</h2>
-
-              <div className="space-y-3">
-                <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-sm sm:text-base lg:text-lg text-gray-700">Fast turnaround</span>
-                </div>
-                <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-sm sm:text-base lg:text-lg text-gray-700">Free diagnostics</span>
-                </div>
-                <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-sm sm:text-base lg:text-lg text-gray-700">Low price guarantee</span>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
