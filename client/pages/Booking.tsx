@@ -912,7 +912,7 @@ export default function Booking() {
                     onClick={() => {
                       const finalSelection = selectionPath[selectionPath.length - 1];
                       const formUrl = deviceFormLinks[finalSelection] || deviceFormLinks['default'];
-                      window.location.href = formUrl;
+                      window.open(formUrl, '_blank');
                     }}
                     disabled={!canContinue}
                     className="bg-blue-600 hover:bg-blue-700 text-white px-8 text-sm sm:text-base lg:text-lg"
