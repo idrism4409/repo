@@ -304,18 +304,8 @@ const deviceHierarchy = {
     icon: Settings,
     question: 'What kind of smartwatch is it?',
     children: {
-      'apple': {
-        name: 'Apple',
-        children: {
-          'apple-watch': { name: 'Apple Watch', final: true }
-        }
-      },
-      'samsung': {
-        name: 'Samsung',
-        children: {
-          'galaxy-watch': { name: 'Galaxy Watch', final: true }
-        }
-      },
+      'apple': { name: 'Apple', final: true },
+      'samsung': { name: 'Samsung', final: true },
       'other-smartwatch': { name: 'Other', final: true }
     }
   },
