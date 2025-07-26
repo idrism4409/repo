@@ -877,7 +877,9 @@ export default function Booking() {
                   <div className="text-sm sm:text-base lg:text-lg text-gray-600">
                     Have questions?{' '}
                     <a
-                      href="tel:(209) 585-1104"
+                      href="https://downtown-mobile.square.site/contact-us"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-blue-600 underline hover:text-blue-800 transition-colors"
                     >
                       Contact us.
