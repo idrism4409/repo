@@ -353,184 +353,184 @@ const deviceHierarchy = {
 // Device-specific form links - All redirect to Square site repair request form
 const deviceFormLinks: Record<string, string> = {
   // iPhone 16 Series
-  'iphone-16-pro-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-16-pro': 'https://downtown-repair.square.site/repair-request',
-  'iphone-16-plus': 'https://downtown-repair.square.site/repair-request',
-  'iphone-16': 'https://downtown-repair.square.site/repair-request',
-  'iphone-16e': 'https://downtown-repair.square.site/repair-request',
+  'iphone-16-pro-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-16-pro': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-16-plus': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-16': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-16e': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 15 Series
-  'iphone-15-pro-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-15-pro': 'https://downtown-repair.square.site/repair-request',
-  'iphone-15-plus': 'https://downtown-repair.square.site/repair-request',
-  'iphone-15': 'https://downtown-repair.square.site/repair-request',
+  'iphone-15-pro-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-15-pro': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-15-plus': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-15': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 14 Series
-  'iphone-14-pro-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-14-pro': 'https://downtown-repair.square.site/repair-request',
-  'iphone-14-plus': 'https://downtown-repair.square.site/repair-request',
-  'iphone-14': 'https://downtown-repair.square.site/repair-request',
+  'iphone-14-pro-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-14-pro': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-14-plus': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-14': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 13 Series
-  'iphone-13-pro-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-13-pro': 'https://downtown-repair.square.site/repair-request',
-  'iphone-13': 'https://downtown-repair.square.site/repair-request',
-  'iphone-13-mini': 'https://downtown-repair.square.site/repair-request',
+  'iphone-13-pro-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-13-pro': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-13': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-13-mini': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 12 Series
-  'iphone-12-pro-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-12-pro': 'https://downtown-repair.square.site/repair-request',
-  'iphone-12': 'https://downtown-repair.square.site/repair-request',
-  'iphone-12-mini': 'https://downtown-repair.square.site/repair-request',
+  'iphone-12-pro-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-12-pro': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-12': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-12-mini': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 11 Series
-  'iphone-11-pro-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-11-pro': 'https://downtown-repair.square.site/repair-request',
-  'iphone-11': 'https://downtown-repair.square.site/repair-request',
+  'iphone-11-pro-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-11-pro': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-11': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone X / XR / XS Series
-  'iphone-xr': 'https://downtown-repair.square.site/repair-request',
-  'iphone-xs-max': 'https://downtown-repair.square.site/repair-request',
-  'iphone-xs': 'https://downtown-repair.square.site/repair-request',
-  'iphone-x': 'https://downtown-repair.square.site/repair-request',
+  'iphone-xr': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-xs-max': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-xs': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-x': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 8 Series
-  'iphone-8-plus': 'https://downtown-repair.square.site/repair-request',
-  'iphone-8': 'https://downtown-repair.square.site/repair-request',
+  'iphone-8-plus': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-8': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone 7 Series
-  'iphone-7-plus': 'https://downtown-repair.square.site/repair-request',
-  'iphone-7': 'https://downtown-repair.square.site/repair-request',
+  'iphone-7-plus': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-7': 'https://downtown-mobile.square.site/repair-request',
 
   // iPhone SE Series
-  'iphone-se-3rd': 'https://downtown-repair.square.site/repair-request',
-  'iphone-se-2nd': 'https://downtown-repair.square.site/repair-request',
-  'iphone-se-1st': 'https://downtown-repair.square.site/repair-request',
+  'iphone-se-3rd': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-se-2nd': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-se-1st': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S25 Series
-  'galaxy-s25': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s25-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s25-ultra': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s25': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s25-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s25-ultra': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S24 Series
-  'galaxy-s24': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s24-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s24-ultra': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s24': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s24-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s24-ultra': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S23 Series
-  'galaxy-s23': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s23-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s23-ultra': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s23-fe': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s23': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s23-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s23-ultra': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s23-fe': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S22 Series
-  'galaxy-s22': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s22-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s22-ultra': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s22': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s22-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s22-ultra': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S21 Series
-  'galaxy-s21': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s21-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s21-ultra': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s21-fe': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s21': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s21-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s21-ultra': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s21-fe': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S20 Series
-  'galaxy-s20': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s20-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s20-ultra': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s20-fe': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s20': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s20-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s20-ultra': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s20-fe': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S10 Series
-  'galaxy-s10': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s10-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s10e': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s10-5g': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s10-lite': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s10': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s10-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s10e': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s10-5g': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s10-lite': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S9 Series
-  'galaxy-s9': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s9-plus': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s9': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s9-plus': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S8 Series
-  'galaxy-s8': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s8-plus': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s8-active': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s8': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s8-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s8-active': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Galaxy S7 Series
-  'galaxy-s7': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s7-edge': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-s7-active': 'https://downtown-repair.square.site/repair-request',
+  'galaxy-s7': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s7-edge': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s7-active': 'https://downtown-mobile.square.site/repair-request',
 
   // Other Phone Brands
-  'google-pixel': 'https://downtown-repair.square.site/repair-request',
-  'motorola': 'https://downtown-repair.square.site/repair-request',
-  'other-phone': 'https://downtown-repair.square.site/repair-request',
+  'google-pixel': 'https://downtown-mobile.square.site/repair-request',
+  'motorola': 'https://downtown-mobile.square.site/repair-request',
+  'other-phone': 'https://downtown-mobile.square.site/repair-request',
 
   // Apple Tablets
-  'ipad': 'https://downtown-repair.square.site/repair-request',
-  'ipad-pro': 'https://downtown-repair.square.site/repair-request',
-  'ipad-mini': 'https://downtown-repair.square.site/repair-request',
-  'ipad-air': 'https://downtown-repair.square.site/repair-request',
+  'ipad': 'https://downtown-mobile.square.site/repair-request',
+  'ipad-pro': 'https://downtown-mobile.square.site/repair-request',
+  'ipad-mini': 'https://downtown-mobile.square.site/repair-request',
+  'ipad-air': 'https://downtown-mobile.square.site/repair-request',
 
   // Samsung Tablets
-  'samsung': 'https://downtown-repair.square.site/repair-request',
-  'other-tablet': 'https://downtown-repair.square.site/repair-request',
+  'samsung': 'https://downtown-mobile.square.site/repair-request',
+  'other-tablet': 'https://downtown-mobile.square.site/repair-request',
 
   // Apple Laptops
-  'macbook': 'https://downtown-repair.square.site/repair-request',
-  'macbook-air': 'https://downtown-repair.square.site/repair-request',
-  'macbook-pro': 'https://downtown-repair.square.site/repair-request',
+  'macbook': 'https://downtown-mobile.square.site/repair-request',
+  'macbook-air': 'https://downtown-mobile.square.site/repair-request',
+  'macbook-pro': 'https://downtown-mobile.square.site/repair-request',
 
   // Windows Laptops
-  'dell': 'https://downtown-repair.square.site/repair-request',
-  'hp': 'https://downtown-repair.square.site/repair-request',
-  'lenovo': 'https://downtown-repair.square.site/repair-request',
-  'asus': 'https://downtown-repair.square.site/repair-request',
-  'acer': 'https://downtown-repair.square.site/repair-request',
-  'microsoft': 'https://downtown-repair.square.site/repair-request',
-  'msi': 'https://downtown-repair.square.site/repair-request',
-  'razer': 'https://downtown-repair.square.site/repair-request',
-  'other-laptop': 'https://downtown-repair.square.site/repair-request',
+  'dell': 'https://downtown-mobile.square.site/repair-request',
+  'hp': 'https://downtown-mobile.square.site/repair-request',
+  'lenovo': 'https://downtown-mobile.square.site/repair-request',
+  'asus': 'https://downtown-mobile.square.site/repair-request',
+  'acer': 'https://downtown-mobile.square.site/repair-request',
+  'microsoft': 'https://downtown-mobile.square.site/repair-request',
+  'msi': 'https://downtown-mobile.square.site/repair-request',
+  'razer': 'https://downtown-mobile.square.site/repair-request',
+  'other-laptop': 'https://downtown-mobile.square.site/repair-request',
 
   // Apple Desktops
-  'imac': 'https://downtown-repair.square.site/repair-request',
-  'mac-mini': 'https://downtown-repair.square.site/repair-request',
-  'mac-studio': 'https://downtown-repair.square.site/repair-request',
+  'imac': 'https://downtown-mobile.square.site/repair-request',
+  'mac-mini': 'https://downtown-mobile.square.site/repair-request',
+  'mac-studio': 'https://downtown-mobile.square.site/repair-request',
 
   // Windows Desktops
-  'dell-alienware': 'https://downtown-repair.square.site/repair-request',
-  'hp-omen': 'https://downtown-repair.square.site/repair-request',
-  'asus-rog': 'https://downtown-repair.square.site/repair-request',
-  'custom': 'https://downtown-repair.square.site/repair-request',
-  'other-desktop': 'https://downtown-repair.square.site/repair-request',
+  'dell-alienware': 'https://downtown-mobile.square.site/repair-request',
+  'hp-omen': 'https://downtown-mobile.square.site/repair-request',
+  'asus-rog': 'https://downtown-mobile.square.site/repair-request',
+  'custom': 'https://downtown-mobile.square.site/repair-request',
+  'other-desktop': 'https://downtown-mobile.square.site/repair-request',
 
   // Smartwatches
-  'apple-watch': 'https://downtown-repair.square.site/repair-request',
-  'galaxy-watch': 'https://downtown-repair.square.site/repair-request',
-  'other-smartwatch': 'https://downtown-repair.square.site/repair-request',
+  'apple-watch': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-watch': 'https://downtown-mobile.square.site/repair-request',
+  'other-smartwatch': 'https://downtown-mobile.square.site/repair-request',
 
   // PlayStation Consoles
-  'playstation-5': 'https://downtown-repair.square.site/repair-request',
-  'playstation-4': 'https://downtown-repair.square.site/repair-request',
-  'playstation-3': 'https://downtown-repair.square.site/repair-request',
+  'playstation-5': 'https://downtown-mobile.square.site/repair-request',
+  'playstation-4': 'https://downtown-mobile.square.site/repair-request',
+  'playstation-3': 'https://downtown-mobile.square.site/repair-request',
 
   // Xbox Consoles
-  'xbox-series-x': 'https://downtown-repair.square.site/repair-request',
-  'xbox-series-s': 'https://downtown-repair.square.site/repair-request',
-  'xbox-one': 'https://downtown-repair.square.site/repair-request',
-  'xbox-360': 'https://downtown-repair.square.site/repair-request',
+  'xbox-series-x': 'https://downtown-mobile.square.site/repair-request',
+  'xbox-series-s': 'https://downtown-mobile.square.site/repair-request',
+  'xbox-one': 'https://downtown-mobile.square.site/repair-request',
+  'xbox-360': 'https://downtown-mobile.square.site/repair-request',
 
   // Nintendo Consoles
-  'switch': 'https://downtown-repair.square.site/repair-request',
-  'switch-lite': 'https://downtown-repair.square.site/repair-request',
-  'switch-2': 'https://downtown-repair.square.site/repair-request',
-  'other-console': 'https://downtown-repair.square.site/repair-request',
+  'switch': 'https://downtown-mobile.square.site/repair-request',
+  'switch-lite': 'https://downtown-mobile.square.site/repair-request',
+  'switch-2': 'https://downtown-mobile.square.site/repair-request',
+  'other-console': 'https://downtown-mobile.square.site/repair-request',
 
   // Something Else
-  'something-else': 'https://downtown-repair.square.site/repair-request',
+  'something-else': 'https://downtown-mobile.square.site/repair-request',
 
   // Default fallback for unmapped devices
-  'default': 'https://downtown-repair.square.site/repair-request'
+  'default': 'https://downtown-mobile.square.site/repair-request'
 };
 
 const deviceTypes = Object.keys(deviceHierarchy).map(key => ({
