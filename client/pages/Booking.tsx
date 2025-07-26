@@ -607,7 +607,7 @@ export default function Booking() {
 
   const getQuestion = (): string => {
     if (selectionPath.length === 0) {
-      return 'What can we help you with today?';
+      return 'What device are you looking to fix?';
     }
     
     const rootCategory = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
