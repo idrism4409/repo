@@ -353,185 +353,219 @@ const deviceHierarchy = {
 // Device-specific form links - All redirect to Square site repair request form
 const deviceFormLinks: Record<string, string> = {
   // iPhone 16 Series
-  'iphone-16-pro-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-16-pro': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-16-plus': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-16': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-16e': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-16-pro-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-16-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-16-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-16': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-16e': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 15 Series
-  'iphone-15-pro-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-15-pro': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-15-plus': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-15': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-15-pro-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-15-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-15-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-15': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 14 Series
-  'iphone-14-pro-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-14-pro': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-14-plus': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-14': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-14-pro-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-14-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-14-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-14': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 13 Series
-  'iphone-13-pro-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-13-pro': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-13': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-13-mini': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-13-pro-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-13-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-13': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-13-mini': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 12 Series
-  'iphone-12-pro-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-12-pro': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-12': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-12-mini': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-12-pro-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-12-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-12': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-12-mini': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 11 Series
-  'iphone-11-pro-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-11-pro': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-11': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-11-pro-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-11-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-11': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone X / XR / XS Series
-  'iphone-xr': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-xs-max': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-xs': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-x': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-xr': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-xs-max': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-xs': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-x': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 8 Series
-  'iphone-8-plus': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-8': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-8-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-8': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone 7 Series
-  'iphone-7-plus': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-7': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-7-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-7': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // iPhone SE Series
-  'iphone-se-3rd': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-se-2nd': 'https://downtown-mobile.square.site/repair-request',
-  'iphone-se-1st': 'https://downtown-mobile.square.site/repair-request',
+  'iphone-se-3rd': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-se-2nd': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-se-1st': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S25 Series
-  'galaxy-s25': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s25-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s25-ultra': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s25': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s25-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s25-ultra': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S24 Series
-  'galaxy-s24': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s24-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s24-ultra': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s24': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s24-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s24-ultra': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S23 Series
-  'galaxy-s23': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s23-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s23-ultra': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s23-fe': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s23': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s23-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s23-ultra': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s23-fe': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S22 Series
-  'galaxy-s22': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s22-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s22-ultra': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s22': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s22-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s22-ultra': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S21 Series
-  'galaxy-s21': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s21-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s21-ultra': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s21-fe': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s21': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s21-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s21-ultra': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s21-fe': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S20 Series
-  'galaxy-s20': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s20-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s20-ultra': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s20-fe': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s20': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s20-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s20-ultra': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s20-fe': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S10 Series
-  'galaxy-s10': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s10-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s10e': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s10-5g': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s10-lite': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s10': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s10-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s10e': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s10-5g': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s10-lite': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S9 Series
-  'galaxy-s9': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s9-plus': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s9': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s9-plus': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S8 Series
-  'galaxy-s8': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s8-plus': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s8-active': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s8': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s8-plus': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s8-active': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Galaxy S7 Series
-  'galaxy-s7': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s7-edge': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-s7-active': 'https://downtown-mobile.square.site/repair-request',
+  'galaxy-s7': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s7-edge': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-s7-active': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Other Phone Brands
-  'google-pixel': 'https://downtown-mobile.square.site/repair-request',
-  'motorola': 'https://downtown-mobile.square.site/repair-request',
-  'other-phone': 'https://downtown-mobile.square.site/repair-request',
+  'google-pixel': 'https://www.turlockphonerepair.com/repair-request',
+  'motorola': 'https://www.turlockphonerepair.com/repair-request',
+  'other-phone': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Apple Tablets
-  'ipad': 'https://downtown-mobile.square.site/repair-request',
-  'ipad-pro': 'https://downtown-mobile.square.site/repair-request',
-  'ipad-mini': 'https://downtown-mobile.square.site/repair-request',
-  'ipad-air': 'https://downtown-mobile.square.site/repair-request',
+  'ipad': 'https://www.turlockphonerepair.com/repair-request',
+  'ipad-pro': 'https://www.turlockphonerepair.com/repair-request',
+  'ipad-mini': 'https://www.turlockphonerepair.com/repair-request',
+  'ipad-air': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Samsung Tablets
-  'samsung': 'https://downtown-mobile.square.site/repair-request',
-  'other-tablet': 'https://downtown-mobile.square.site/repair-request',
+  'samsung': 'https://www.turlockphonerepair.com/repair-request',
+  'other-tablet': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Apple Laptops
-  'macbook': 'https://downtown-mobile.square.site/repair-request',
-  'macbook-air': 'https://downtown-mobile.square.site/repair-request',
-  'macbook-pro': 'https://downtown-mobile.square.site/repair-request',
+  'macbook': 'https://www.turlockphonerepair.com/repair-request',
+  'macbook-air': 'https://www.turlockphonerepair.com/repair-request',
+  'macbook-pro': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Windows Laptops
-  'dell': 'https://downtown-mobile.square.site/repair-request',
-  'hp': 'https://downtown-mobile.square.site/repair-request',
-  'lenovo': 'https://downtown-mobile.square.site/repair-request',
-  'asus': 'https://downtown-mobile.square.site/repair-request',
-  'acer': 'https://downtown-mobile.square.site/repair-request',
-  'microsoft': 'https://downtown-mobile.square.site/repair-request',
-  'msi': 'https://downtown-mobile.square.site/repair-request',
-  'razer': 'https://downtown-mobile.square.site/repair-request',
-  'other-laptop': 'https://downtown-mobile.square.site/repair-request',
+  'dell': 'https://www.turlockphonerepair.com/repair-request',
+  'hp': 'https://www.turlockphonerepair.com/repair-request',
+  'lenovo': 'https://www.turlockphonerepair.com/repair-request',
+  'asus': 'https://www.turlockphonerepair.com/repair-request',
+  'acer': 'https://www.turlockphonerepair.com/repair-request',
+  'microsoft': 'https://www.turlockphonerepair.com/repair-request',
+  'msi': 'https://www.turlockphonerepair.com/repair-request',
+  'razer': 'https://www.turlockphonerepair.com/repair-request',
+  'other-laptop': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Apple Desktops
-  'imac': 'https://downtown-mobile.square.site/repair-request',
-  'mac-mini': 'https://downtown-mobile.square.site/repair-request',
-  'mac-studio': 'https://downtown-mobile.square.site/repair-request',
+  'imac': 'https://www.turlockphonerepair.com/repair-request',
+  'mac-mini': 'https://www.turlockphonerepair.com/repair-request',
+  'mac-studio': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Windows Desktops
-  'dell-alienware': 'https://downtown-mobile.square.site/repair-request',
-  'hp-omen': 'https://downtown-mobile.square.site/repair-request',
-  'asus-rog': 'https://downtown-mobile.square.site/repair-request',
-  'custom': 'https://downtown-mobile.square.site/repair-request',
-  'other-desktop': 'https://downtown-mobile.square.site/repair-request',
+  'dell-alienware': 'https://www.turlockphonerepair.com/repair-request',
+  'hp-omen': 'https://www.turlockphonerepair.com/repair-request',
+  'asus-rog': 'https://www.turlockphonerepair.com/repair-request',
+  'custom': 'https://www.turlockphonerepair.com/repair-request',
+  'other-desktop': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Smartwatches
-  'apple-watch': 'https://downtown-mobile.square.site/repair-request',
-  'galaxy-watch': 'https://downtown-mobile.square.site/repair-request',
-  'other-smartwatch': 'https://downtown-mobile.square.site/repair-request',
+  'apple-watch': 'https://www.turlockphonerepair.com/repair-request',
+  'galaxy-watch': 'https://www.turlockphonerepair.com/repair-request',
+  'other-smartwatch': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // PlayStation Consoles
-  'playstation-5': 'https://downtown-mobile.square.site/repair-request',
-  'playstation-4': 'https://downtown-mobile.square.site/repair-request',
-  'playstation-3': 'https://downtown-mobile.square.site/repair-request',
+  'playstation-5': 'https://www.turlockphonerepair.com/repair-request',
+  'playstation-4': 'https://www.turlockphonerepair.com/repair-request',
+  'playstation-3': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Xbox Consoles
-  'xbox-series-x': 'https://downtown-mobile.square.site/repair-request',
-  'xbox-series-s': 'https://downtown-mobile.square.site/repair-request',
-  'xbox-one': 'https://downtown-mobile.square.site/repair-request',
-  'xbox-360': 'https://downtown-mobile.square.site/repair-request',
+  'xbox-series-x': 'https://www.turlockphonerepair.com/repair-request',
+  'xbox-series-s': 'https://www.turlockphonerepair.com/repair-request',
+  'xbox-one': 'https://www.turlockphonerepair.com/repair-request',
+  'xbox-360': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Nintendo Consoles
-  'switch': 'https://downtown-mobile.square.site/repair-request',
-  'switch-lite': 'https://downtown-mobile.square.site/repair-request',
-  'switch-2': 'https://downtown-mobile.square.site/repair-request',
-  'other-console': 'https://downtown-mobile.square.site/repair-request',
+  'switch': 'https://www.turlockphonerepair.com/repair-request',
+  'switch-lite': 'https://www.turlockphonerepair.com/repair-request',
+  'switch-2': 'https://www.turlockphonerepair.com/repair-request',
+  'other-console': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Something Else
-  'something-else': 'https://downtown-mobile.square.site/repair-request',
+  'something-else': 'https://www.turlockphonerepair.com/repair-request',
+
 
   // Default fallback for unmapped devices
-  'default': 'https://downtown-mobile.square.site/repair-request'
+  'default': 'https://www.turlockphonerepair.com/repair-request'
 };
+
+
 
 const deviceTypes = Object.keys(deviceHierarchy).map(key => ({
   id: key,
