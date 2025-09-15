@@ -209,12 +209,7 @@ const deviceHierarchy = {
     children: {
       'apple': {
         name: 'Apple',
-        children: {
-          'ipad': { name: 'iPad', final: true },
-          'ipad-pro': { name: 'iPad Pro', final: true },
-          'ipad-mini': { name: 'iPad Mini', final: true },
-          'ipad-air': { name: 'iPad Air', final: true }
-        }
+        final: true
       },
       'samsung': { name: 'Samsung', final: true },
       'other-tablet': { name: 'Other', final: true }
@@ -442,7 +437,8 @@ const deviceFormLinks: Record<string, string> = {
   'motorola': 'https://www.turlockphonerepair.com/motorola',
   'other-phone': 'https://www.turlockphonerepair.com/something-else',
 
-  // Apple Tablets (map all to iPads page)
+  // Apple Tablets (map Apple brand directly to iPads page)
+  'apple': 'https://www.turlockphonerepair.com/ipads',
   'ipad': 'https://www.turlockphonerepair.com/ipads',
   'ipad-pro': 'https://www.turlockphonerepair.com/ipads',
   'ipad-mini': 'https://www.turlockphonerepair.com/ipads',
