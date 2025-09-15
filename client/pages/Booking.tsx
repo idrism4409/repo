@@ -103,12 +103,8 @@ const deviceHierarchy = {
             }
           },
           'iphone-se-series': {
-            name: 'iPhone SE Series',
-            children: {
-              'iphone-se-3rd': { name: 'iPhone SE (3rd gen)', final: true },
-              'iphone-se-2nd': { name: 'iPhone SE (2nd gen)', final: true },
-              'iphone-se-1st': { name: 'iPhone SE (1st gen)', final: true }
-            }
+            name: 'iPhone SE',
+            final: true
           }
         }
       },
@@ -385,10 +381,7 @@ const deviceFormLinks: Record<string, string> = {
   'iphone-7-plus': 'https://www.turlockphonerepair.com/iphone-7-plus',
   'iphone-7': 'https://www.turlockphonerepair.com/iphone-7',
 
-  // iPhone SE Series (map all to general SE page)
-  'iphone-se-3rd': 'https://www.turlockphonerepair.com/iphone-se',
-  'iphone-se-2nd': 'https://www.turlockphonerepair.com/iphone-se',
-  'iphone-se-1st': 'https://www.turlockphonerepair.com/iphone-se',
+  'iphone-se-series': 'https://www.turlockphonerepair.com/iphone-se',
 
   // Samsung Galaxy S25 Series
   'galaxy-s25': 'https://www.turlockphonerepair.com/galaxy-s25',
