@@ -130,13 +130,6 @@ const linksByCategory: Record<string, { label: string; url: string }[]> = {
   ],
 };
 
-const generalLinks: { label: string; url: string }[] = [
-  { label: 'Home', url: 'https://www.turlockphonerepair.com/home' },
-  { label: 'Privacy Policy', url: 'https://www.turlockphonerepair.com/privacy-policy' },
-  { label: 'Terms and Conditions', url: 'https://www.turlockphonerepair.com/terms-and-conditions' },
-  { label: 'Book a repair', url: 'https://www.turlockphonerepair.com/book-a-repair' },
-  { label: 'Contact Us', url: 'https://www.turlockphonerepair.com/contact-us' },
-];
 
 function getDeviceImage(deviceId: string) {
   switch (deviceId) {
@@ -207,24 +200,6 @@ export default function Booking() {
                 ))}
               </div>
 
-              {/* General links */}
-              <div className="mt-10 sm:mt-12">
-                <h2 className="text-lg sm:text-xl font-semibold text-gray-900 mb-3">Quick links</h2>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  {generalLinks.map((link) => (
-                    <a
-                      key={link.url}
-                      href={link.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-between rounded-md border-2 border-gray-200 bg-white px-4 py-3 text-sm sm:text-base hover:border-gray-300"
-                    >
-                      <span>{link.label}</span>
-                      <ExternalLink className="h-4 w-4" />
-                    </a>
-                  ))}
-                </div>
-              </div>
             </>
           ) : (
             <>
