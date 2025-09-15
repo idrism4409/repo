@@ -288,31 +288,9 @@ const deviceHierarchy = {
     icon: Gamepad2,
     question: 'What kind of game console is it?',
     children: {
-      'playstation': {
-        name: 'PlayStation',
-        children: {
-          'playstation-5': { name: 'PlayStation 5', final: true },
-          'playstation-4': { name: 'PlayStation 4', final: true },
-          'playstation-3': { name: 'PlayStation 3', final: true }
-        }
-      },
-      'xbox': {
-        name: 'Xbox',
-        children: {
-          'xbox-series-x': { name: 'Xbox Series X', final: true },
-          'xbox-series-s': { name: 'Xbox Series S', final: true },
-          'xbox-one': { name: 'Xbox One', final: true },
-          'xbox-360': { name: 'Xbox 360', final: true }
-        }
-      },
-      'nintendo': {
-        name: 'Nintendo',
-        children: {
-          'switch': { name: 'Switch', final: true },
-          'switch-lite': { name: 'Switch Lite', final: true },
-          'switch-2': { name: 'Switch 2', final: true }
-        }
-      },
+      'playstation': { name: 'PlayStation', final: true },
+      'xbox': { name: 'Xbox', final: true },
+      'nintendo': { name: 'Nintendo', final: true },
       'other-console': { name: 'Other', final: true }
     }
   },
@@ -481,6 +459,11 @@ const deviceFormLinks: Record<string, string> = {
   'apple-watch': 'https://www.turlockphonerepair.com/apple-watch',
   'galaxy-watch': 'https://www.turlockphonerepair.com/galaxy-watch',
   'other-smartwatch': 'https://www.turlockphonerepair.com/other-watches',
+
+  // Console brands direct
+  'playstation': 'https://www.turlockphonerepair.com/playstation',
+  'xbox': 'https://www.turlockphonerepair.com/xbox-one',
+  'nintendo': 'https://www.turlockphonerepair.com/switch',
 
   // PlayStation Consoles (map all to PlayStation)
   'playstation-5': 'https://www.turlockphonerepair.com/playstation',
