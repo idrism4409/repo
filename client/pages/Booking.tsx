@@ -198,23 +198,6 @@ const deviceHierarchy = {
               'galaxy-s7-edge': { name: 'Galaxy S7 Edge', final: true },
               'galaxy-s7-active': { name: 'Galaxy S7 Active', final: true }
             }
-          },
-          'galaxy-s22-series': {
-            name: 'Galaxy S22 Series',
-            children: {
-              'galaxy-s22': { name: 'Galaxy S22', final: true },
-              'galaxy-s22-plus': { name: 'Galaxy S22+', final: true },
-              'galaxy-s22-ultra': { name: 'Galaxy S22 Ultra', final: true }
-            }
-          },
-          'galaxy-s21-series': {
-            name: 'Galaxy S21 Series',
-            children: {
-              'galaxy-s21': { name: 'Galaxy S21', final: true },
-              'galaxy-s21-plus': { name: 'Galaxy S21+', final: true },
-              'galaxy-s21-ultra': { name: 'Galaxy S21 Ultra', final: true },
-              'galaxy-s21-fe': { name: 'Galaxy S21 FE', final: true }
-            }
           }
         }
       },
@@ -350,222 +333,189 @@ const deviceHierarchy = {
   }
 };
 
-// Device-specific form links - All redirect to Square site repair request form
+// Device-specific external links
 const deviceFormLinks: Record<string, string> = {
   // iPhone 16 Series
-  'iphone-16-pro-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-16-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-16-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-16': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-16e': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-16-pro-max': 'https://www.turlockphonerepair.com/iphone-16-pro-max',
+  'iphone-16-pro': 'https://www.turlockphonerepair.com/iphone-16-pro',
+  'iphone-16-plus': 'https://www.turlockphonerepair.com/iphone-16-plus',
+  'iphone-16': 'https://www.turlockphonerepair.com/iphone-16',
+  'iphone-16e': 'https://www.turlockphonerepair.com/iphone-16e',
 
   // iPhone 15 Series
-  'iphone-15-pro-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-15-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-15-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-15': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-15-pro-max': 'https://www.turlockphonerepair.com/iphone-15-pro-max',
+  'iphone-15-pro': 'https://www.turlockphonerepair.com/iphone-15-pro',
+  'iphone-15-plus': 'https://www.turlockphonerepair.com/iphone-15-plus',
+  'iphone-15': 'https://www.turlockphonerepair.com/iphone-15',
 
   // iPhone 14 Series
-  'iphone-14-pro-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-14-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-14-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-14': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-14-pro-max': 'https://www.turlockphonerepair.com/iphone-14-pro-max',
+  'iphone-14-pro': 'https://www.turlockphonerepair.com/iphone-14-pro',
+  'iphone-14-plus': 'https://www.turlockphonerepair.com/iphone-14-plus',
+  'iphone-14': 'https://www.turlockphonerepair.com/iphone-14',
 
   // iPhone 13 Series
-  'iphone-13-pro-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-13-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-13': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-13-mini': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-13-pro-max': 'https://www.turlockphonerepair.com/iphone-13-pro-max',
+  'iphone-13-pro': 'https://www.turlockphonerepair.com/iphone-13-pro',
+  'iphone-13': 'https://www.turlockphonerepair.com/iphone-13',
+  'iphone-13-mini': 'https://www.turlockphonerepair.com/iphone-13-mini',
 
   // iPhone 12 Series
-  'iphone-12-pro-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-12-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-12': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-12-mini': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-12-pro-max': 'https://www.turlockphonerepair.com/iphone-12-pro-max',
+  'iphone-12-pro': 'https://www.turlockphonerepair.com/iphone-12-pro',
+  'iphone-12': 'https://www.turlockphonerepair.com/iphone-12',
+  'iphone-12-mini': 'https://www.turlockphonerepair.com/iphone-12-mini',
 
   // iPhone 11 Series
-  'iphone-11-pro-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-11-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-11': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-11-pro-max': 'https://www.turlockphonerepair.com/iphone-11-pro-max',
+  'iphone-11-pro': 'https://www.turlockphonerepair.com/iphone-11-pro',
+  'iphone-11': 'https://www.turlockphonerepair.com/iphone-11',
 
   // iPhone X / XR / XS Series
-  'iphone-xr': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-xs-max': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-xs': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-x': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-xr': 'https://www.turlockphonerepair.com/iphone-xr',
+  'iphone-xs-max': 'https://www.turlockphonerepair.com/iphone-xs-max',
+  'iphone-xs': 'https://www.turlockphonerepair.com/iphone-xs',
+  'iphone-x': 'https://www.turlockphonerepair.com/iphone-x',
 
   // iPhone 8 Series
-  'iphone-8-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-8': 'https://www.turlockphonerepair.com/repair-request',
-
+  'iphone-8-plus': 'https://www.turlockphonerepair.com/iphone-8-plus',
+  'iphone-8': 'https://www.turlockphonerepair.com/iphone-8',
 
   // iPhone 7 Series
-  'iphone-7-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-7': 'https://www.turlockphonerepair.com/repair-request',
+  'iphone-7-plus': 'https://www.turlockphonerepair.com/iphone-7-plus',
+  'iphone-7': 'https://www.turlockphonerepair.com/iphone-7',
 
-
-  // iPhone SE Series
-  'iphone-se-3rd': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-se-2nd': 'https://www.turlockphonerepair.com/repair-request',
-  'iphone-se-1st': 'https://www.turlockphonerepair.com/repair-request',
-
+  // iPhone SE Series (map all to general SE page)
+  'iphone-se-3rd': 'https://www.turlockphonerepair.com/iphone-se',
+  'iphone-se-2nd': 'https://www.turlockphonerepair.com/iphone-se',
+  'iphone-se-1st': 'https://www.turlockphonerepair.com/iphone-se',
 
   // Samsung Galaxy S25 Series
-  'galaxy-s25': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s25-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s25-ultra': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s25': 'https://www.turlockphonerepair.com/galaxy-s25',
+  'galaxy-s25-plus': 'https://www.turlockphonerepair.com/galaxy-s25-1',
+  'galaxy-s25-ultra': 'https://www.turlockphonerepair.com/galaxy-s25-ultra',
 
   // Samsung Galaxy S24 Series
-  'galaxy-s24': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s24-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s24-ultra': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s24': 'https://www.turlockphonerepair.com/galaxy-s24',
+  'galaxy-s24-plus': 'https://www.turlockphonerepair.com/galaxy-s24-1',
+  'galaxy-s24-ultra': 'https://www.turlockphonerepair.com/galaxy-s24-ultra',
 
   // Samsung Galaxy S23 Series
-  'galaxy-s23': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s23-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s23-ultra': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s23-fe': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s23': 'https://www.turlockphonerepair.com/galaxy-s23',
+  'galaxy-s23-plus': 'https://www.turlockphonerepair.com/galaxy-s23-1',
+  'galaxy-s23-ultra': 'https://www.turlockphonerepair.com/galaxy-s23-ultra',
+  'galaxy-s23-fe': 'https://www.turlockphonerepair.com/galaxy-s23-fe',
 
   // Samsung Galaxy S22 Series
-  'galaxy-s22': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s22-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s22-ultra': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s22': 'https://www.turlockphonerepair.com/galaxy-s22',
+  'galaxy-s22-plus': 'https://www.turlockphonerepair.com/galaxy-s22-1',
+  'galaxy-s22-ultra': 'https://www.turlockphonerepair.com/galaxy-s22-ultra',
 
   // Samsung Galaxy S21 Series
-  'galaxy-s21': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s21-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s21-ultra': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s21-fe': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s21': 'https://www.turlockphonerepair.com/galaxy-s21',
+  'galaxy-s21-plus': 'https://www.turlockphonerepair.com/galaxy-s21-1',
+  'galaxy-s21-ultra': 'https://www.turlockphonerepair.com/galaxy-s21-ultra',
+  'galaxy-s21-fe': 'https://www.turlockphonerepair.com/galaxy-s21-fe',
 
   // Samsung Galaxy S20 Series
-  'galaxy-s20': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s20-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s20-ultra': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s20-fe': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s20': 'https://www.turlockphonerepair.com/galaxy-s20',
+  'galaxy-s20-plus': 'https://www.turlockphonerepair.com/galaxy-s20-1',
+  'galaxy-s20-ultra': 'https://www.turlockphonerepair.com/galaxy-s20-ultra',
+  'galaxy-s20-fe': 'https://www.turlockphonerepair.com/galaxy-s20-fe',
 
   // Samsung Galaxy S10 Series
-  'galaxy-s10': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s10-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s10e': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s10-5g': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s10-lite': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s10': 'https://www.turlockphonerepair.com/galaxy-s10',
+  'galaxy-s10-plus': 'https://www.turlockphonerepair.com/galaxy-s10-1',
+  'galaxy-s10e': 'https://www.turlockphonerepair.com/galaxy-s10e',
+  'galaxy-s10-5g': 'https://www.turlockphonerepair.com/galaxy-s10-5g',
+  'galaxy-s10-lite': 'https://www.turlockphonerepair.com/galaxy-s10-lite',
 
   // Samsung Galaxy S9 Series
-  'galaxy-s9': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s9-plus': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s9': 'https://www.turlockphonerepair.com/galaxy-s9',
+  'galaxy-s9-plus': 'https://www.turlockphonerepair.com/galaxy-s9-1',
 
   // Samsung Galaxy S8 Series
-  'galaxy-s8': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s8-plus': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s8-active': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s8': 'https://www.turlockphonerepair.com/galaxy-s8',
+  'galaxy-s8-plus': 'https://www.turlockphonerepair.com/galaxy-s8-1',
+  'galaxy-s8-active': 'https://www.turlockphonerepair.com/galaxy-s8-active',
 
   // Samsung Galaxy S7 Series
-  'galaxy-s7': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s7-edge': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-s7-active': 'https://www.turlockphonerepair.com/repair-request',
-
+  'galaxy-s7': 'https://www.turlockphonerepair.com/galaxy-s7',
+  'galaxy-s7-edge': 'https://www.turlockphonerepair.com/galaxy-s7-edge',
+  'galaxy-s7-active': 'https://www.turlockphonerepair.com/galaxy-s7-active',
 
   // Other Phone Brands
-  'google-pixel': 'https://www.turlockphonerepair.com/repair-request',
-  'motorola': 'https://www.turlockphonerepair.com/repair-request',
-  'other-phone': 'https://www.turlockphonerepair.com/repair-request',
+  'google-pixel': 'https://www.turlockphonerepair.com/google-pixel',
+  'motorola': 'https://www.turlockphonerepair.com/motorola',
+  'other-phone': 'https://www.turlockphonerepair.com/something-else',
 
-
-  // Apple Tablets
-  'ipad': 'https://www.turlockphonerepair.com/repair-request',
-  'ipad-pro': 'https://www.turlockphonerepair.com/repair-request',
-  'ipad-mini': 'https://www.turlockphonerepair.com/repair-request',
-  'ipad-air': 'https://www.turlockphonerepair.com/repair-request',
-
+  // Apple Tablets (map all to iPads page)
+  'ipad': 'https://www.turlockphonerepair.com/ipads',
+  'ipad-pro': 'https://www.turlockphonerepair.com/ipads',
+  'ipad-mini': 'https://www.turlockphonerepair.com/ipads',
+  'ipad-air': 'https://www.turlockphonerepair.com/ipads',
 
   // Samsung Tablets
-  'samsung': 'https://www.turlockphonerepair.com/repair-request',
-  'other-tablet': 'https://www.turlockphonerepair.com/repair-request',
-
+  'samsung': 'https://www.turlockphonerepair.com/samsung-tablets',
+  'other-tablet': 'https://www.turlockphonerepair.com/other-tablets',
 
   // Apple Laptops
-  'macbook': 'https://www.turlockphonerepair.com/repair-request',
-  'macbook-air': 'https://www.turlockphonerepair.com/repair-request',
-  'macbook-pro': 'https://www.turlockphonerepair.com/repair-request',
-
+  'macbook': 'https://www.turlockphonerepair.com/apple-macbook',
+  'macbook-air': 'https://www.turlockphonerepair.com/apple-macbook',
+  'macbook-pro': 'https://www.turlockphonerepair.com/apple-macbook',
 
   // Windows Laptops
-  'dell': 'https://www.turlockphonerepair.com/repair-request',
-  'hp': 'https://www.turlockphonerepair.com/repair-request',
-  'lenovo': 'https://www.turlockphonerepair.com/repair-request',
-  'asus': 'https://www.turlockphonerepair.com/repair-request',
-  'acer': 'https://www.turlockphonerepair.com/repair-request',
-  'microsoft': 'https://www.turlockphonerepair.com/repair-request',
-  'msi': 'https://www.turlockphonerepair.com/repair-request',
-  'razer': 'https://www.turlockphonerepair.com/repair-request',
-  'other-laptop': 'https://www.turlockphonerepair.com/repair-request',
-
+  'dell': 'https://www.turlockphonerepair.com/windows-laptops',
+  'hp': 'https://www.turlockphonerepair.com/windows-laptops',
+  'lenovo': 'https://www.turlockphonerepair.com/windows-laptops',
+  'asus': 'https://www.turlockphonerepair.com/windows-laptops',
+  'acer': 'https://www.turlockphonerepair.com/windows-laptops',
+  'microsoft': 'https://www.turlockphonerepair.com/windows-laptops',
+  'msi': 'https://www.turlockphonerepair.com/windows-laptops',
+  'razer': 'https://www.turlockphonerepair.com/windows-laptops',
+  'other-laptop': 'https://www.turlockphonerepair.com/windows-laptops',
 
   // Apple Desktops
-  'imac': 'https://www.turlockphonerepair.com/repair-request',
-  'mac-mini': 'https://www.turlockphonerepair.com/repair-request',
-  'mac-studio': 'https://www.turlockphonerepair.com/repair-request',
-
+  'imac': 'https://www.turlockphonerepair.com/mac',
+  'mac-mini': 'https://www.turlockphonerepair.com/mac',
+  'mac-studio': 'https://www.turlockphonerepair.com/mac',
 
   // Windows Desktops
-  'dell-alienware': 'https://www.turlockphonerepair.com/repair-request',
-  'hp-omen': 'https://www.turlockphonerepair.com/repair-request',
-  'asus-rog': 'https://www.turlockphonerepair.com/repair-request',
-  'custom': 'https://www.turlockphonerepair.com/repair-request',
-  'other-desktop': 'https://www.turlockphonerepair.com/repair-request',
-
+  'dell-alienware': 'https://www.turlockphonerepair.com/windows-desktops',
+  'hp-omen': 'https://www.turlockphonerepair.com/windows-desktops',
+  'asus-rog': 'https://www.turlockphonerepair.com/windows-desktops',
+  'acer': 'https://www.turlockphonerepair.com/windows-desktops',
+  'custom': 'https://www.turlockphonerepair.com/windows-desktops',
+  'other-desktop': 'https://www.turlockphonerepair.com/windows-desktops',
 
   // Smartwatches
-  'apple-watch': 'https://www.turlockphonerepair.com/repair-request',
-  'galaxy-watch': 'https://www.turlockphonerepair.com/repair-request',
-  'other-smartwatch': 'https://www.turlockphonerepair.com/repair-request',
+  'apple-watch': 'https://www.turlockphonerepair.com/apple-watch',
+  'galaxy-watch': 'https://www.turlockphonerepair.com/galaxy-watch',
+  'other-smartwatch': 'https://www.turlockphonerepair.com/other-watches',
 
-
-  // PlayStation Consoles
-  'playstation-5': 'https://www.turlockphonerepair.com/repair-request',
-  'playstation-4': 'https://www.turlockphonerepair.com/repair-request',
-  'playstation-3': 'https://www.turlockphonerepair.com/repair-request',
-
+  // PlayStation Consoles (map all to PlayStation)
+  'playstation-5': 'https://www.turlockphonerepair.com/playstation',
+  'playstation-4': 'https://www.turlockphonerepair.com/playstation',
+  'playstation-3': 'https://www.turlockphonerepair.com/playstation',
 
   // Xbox Consoles
-  'xbox-series-x': 'https://www.turlockphonerepair.com/repair-request',
-  'xbox-series-s': 'https://www.turlockphonerepair.com/repair-request',
-  'xbox-one': 'https://www.turlockphonerepair.com/repair-request',
-  'xbox-360': 'https://www.turlockphonerepair.com/repair-request',
-
+  'xbox-series-x': 'https://www.turlockphonerepair.com/xbox-one',
+  'xbox-series-s': 'https://www.turlockphonerepair.com/xbox-one',
+  'xbox-one': 'https://www.turlockphonerepair.com/xbox-one',
+  'xbox-360': 'https://www.turlockphonerepair.com/xbox-one',
 
   // Nintendo Consoles
-  'switch': 'https://www.turlockphonerepair.com/repair-request',
-  'switch-lite': 'https://www.turlockphonerepair.com/repair-request',
-  'switch-2': 'https://www.turlockphonerepair.com/repair-request',
-  'other-console': 'https://www.turlockphonerepair.com/repair-request',
-
+  'switch': 'https://www.turlockphonerepair.com/switch',
+  'switch-lite': 'https://www.turlockphonerepair.com/switch',
+  'switch-2': 'https://www.turlockphonerepair.com/switch',
+  'other-console': 'https://www.turlockphonerepair.com/handheld-console',
 
   // Something Else
-  'something-else': 'https://www.turlockphonerepair.com/repair-request',
+  'something-else': 'https://www.turlockphonerepair.com/something-else',
 
-
-  // Default fallback for unmapped devices
-  'default': 'https://www.turlockphonerepair.com/repair-request'
+  // Default fallback
+  'default': 'https://www.turlockphonerepair.com/book-a-repair'
 };
-
-
 
 const deviceTypes = Object.keys(deviceHierarchy).map(key => ({
   id: key,
@@ -587,7 +537,6 @@ export default function Booking() {
   // Navigate through the hierarchy
   const getCurrentLevel = (): HierarchyNode | null => {
     let current: any = deviceHierarchy;
-    
     for (const key of selectionPath) {
       if (current?.children?.[key]) {
         current = current.children[key];
@@ -595,24 +544,17 @@ export default function Booking() {
         current = current?.[key];
       }
     }
-    
     return current;
   };
 
   const getCurrentOptions = (): Array<{id: string, name: string}> => {
     const current = getCurrentLevel();
-    
     if (selectionPath.length === 0) {
       return deviceTypes.map(device => ({ id: device.id, name: device.name }));
     }
-    
     if (current?.children) {
-      return Object.keys(current.children).map(key => ({
-        id: key,
-        name: current.children![key].name
-      }));
+      return Object.keys(current.children).map(key => ({ id: key, name: current.children![key].name }));
     }
-    
     return [];
   };
 
@@ -633,7 +575,6 @@ export default function Booking() {
     if (selectionPath.length === 0) {
       return 'What device are you looking to fix?';
     }
-    
     const rootCategory = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
     return rootCategory?.question || 'What device do you need help with?';
   };
@@ -641,7 +582,6 @@ export default function Booking() {
   const handleSelection = (value: string) => {
     const newPath = [...selectionPath, value];
     const newSelections = { ...currentSelections, [selectionPath.length]: value };
-    
     setSelectionPath(newPath);
     setCurrentSelections(newSelections);
   };
@@ -651,7 +591,6 @@ export default function Booking() {
       const newPath = selectionPath.slice(0, -1);
       const newSelections = { ...currentSelections };
       delete newSelections[selectionPath.length - 1];
-      
       setSelectionPath(newPath);
       setCurrentSelections(newSelections);
     }
@@ -659,77 +598,57 @@ export default function Booking() {
 
   const getSelectedDeviceName = (): string => {
     if (selectionPath.length === 0) return 'Device repair';
-    
     const current = getCurrentLevel();
     return current?.name || 'Unknown device';
   };
 
   const getDeviceIcon = () => {
     if (selectionPath.length === 0) return Settings;
-    
     const rootCategory = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
     return rootCategory?.icon || Settings;
   };
 
   const getOptionsForLevel = (level: number): Array<{id: string, name: string}> => {
     if (level === 1) {
-      // Brand level - get options for the selected category
       if (selectionPath.length >= 1) {
         const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
         if (category?.children) {
-          return Object.keys(category.children).map(key => ({
-            id: key,
-            name: category.children![key].name
-          }));
+          return Object.keys(category.children).map(key => ({ id: key, name: category.children![key].name }));
         }
       }
     } else if (level === 2) {
-      // Series level - get options for the selected brand
       if (selectionPath.length >= 2) {
         const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
         const brand = category?.children?.[selectionPath[1]];
         if (brand?.children) {
-          return Object.keys(brand.children).map(key => ({
-            id: key,
-            name: brand.children![key].name
-          }));
+          return Object.keys(brand.children).map(key => ({ id: key, name: brand.children![key].name }));
         }
       }
     } else if (level === 3) {
-      // Model level - get options for the selected series
       if (selectionPath.length >= 3) {
         const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
         const brand = category?.children?.[selectionPath[1]];
         const series = brand?.children?.[selectionPath[2]];
         if (series?.children) {
-          return Object.keys(series.children).map(key => ({
-            id: key,
-            name: series.children![key].name
-          }));
+          return Object.keys(series.children).map(key => ({ id: key, name: series.children![key].name }));
         }
       }
     } else if (level === 4) {
-      // Variant level - get options for the selected model
       if (selectionPath.length >= 4) {
         const category = deviceHierarchy[selectionPath[0] as keyof typeof deviceHierarchy];
         const brand = category?.children?.[selectionPath[1]];
         const series = brand?.children?.[selectionPath[2]];
         const model = series?.children?.[selectionPath[3]];
         if (model?.children) {
-          return Object.keys(model.children).map(key => ({
-            id: key,
-            name: model.children![key].name
-          }));
+          return Object.keys(model.children).map(key => ({ id: key, name: model.children![key].name }));
         }
       }
     }
-
     return [];
   };
 
   const getLabelForLevel = (level: number): string => {
     const category = selectionPath[0];
-
     if (category === 'smartphones') {
       const labels = ['Brand', 'Series', 'Model'];
       return labels[level - 1] || 'Selection';
@@ -746,24 +665,16 @@ export default function Booking() {
       const labels = ['Brand', 'Model'];
       return labels[level - 1] || 'Selection';
     }
-
-    // Default fallback
     return ['Brand', 'Series', 'Model', 'Variant'][level - 1] || 'Selection';
   };
 
   const handleSelectionAtLevel = (level: number, value: string) => {
-    // Truncate the path to the current level and add the new selection
     const newPath = [...selectionPath.slice(0, level), value];
     const newSelections = { ...currentSelections };
-
-    // Clear selections after this level
     for (let i = level; i <= 4; i++) {
       delete newSelections[i];
     }
-
-    // Set the new selection
     newSelections[level] = value;
-
     setSelectionPath(newPath);
     setCurrentSelections(newSelections);
   };
@@ -869,15 +780,12 @@ export default function Booking() {
                 <div className="space-y-12">
                   {/* Show all dropdowns in the hierarchy */}
                   {(() => {
-                    const dropdowns = [];
-
-                    // Start from brand level (level 1) since category is already selected
+                    const dropdowns = [] as JSX.Element[];
                     for (let level = 1; level <= 4; level++) {
                       const options = getOptionsForLevel(level);
                       const isDisabled = level > selectionPath.length;
                       const currentValue = level <= selectionPath.length ? selectionPath[level] : '';
                       const label = getLabelForLevel(level);
-
                       if (options.length > 0) {
                         dropdowns.push(
                           <div key={level}>
@@ -904,7 +812,6 @@ export default function Booking() {
                         );
                       }
                     }
-
                     return dropdowns;
                   })()}
 
